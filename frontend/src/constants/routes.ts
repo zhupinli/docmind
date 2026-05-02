@@ -1,5 +1,6 @@
 export const ROUTES = {
-  resumeUpload: '/upload',
+  knowledgebase: '/knowledgebase',
   knowledgebaseUpload: '/knowledgebase/upload',
+  knowledgebaseChat: '/knowledgebase/chat',
 } as const;
 

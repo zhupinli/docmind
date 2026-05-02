@@ -1,0 +1,271 @@
+package docmind.common.aspect;
+
+import docmind.common.annotation.RateLimit;
+import docmind.common.exception.RateLimitExceededException;
+import jakarta.servlet.http.HttpServletRequest;
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.aspectj.lang.ProceedingJoinPoint;
+import org.aspectj.lang.annotation.Around;
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.reflect.MethodSignature;
+import org.redisson.api.RScript;
+import org.redisson.api.RedissonClient;
+import org.redisson.client.codec.StringCodec;
+import org.springframework.core.io.ClassPathResource;
+import org.springframework.stereotype.Component;
+import org.springframework.web.context.request.RequestContextHolder;
+import org.springframework.web.context.request.ServletRequestAttributes;
+
+import java.io.IOException;
+import java.lang.reflect.Method;
+import java.nio.charset.StandardCharsets;
+import java.util.Collections;
+import java.util.List;
+import java.util.UUID;
+
+/**
+ * Rate limit aspect.
+ */
+@Slf4j
+@Aspect
+@Component
+@RequiredArgsConstructor
+public class RateLimitAspect {
+
+  private static final String LUA_SCRIPT;
+
+  private final RedissonClient redissonClient;
+
+  private String luaScriptSha;
+  private RScript rScript;
+
+  static {
+    try {
+      ClassPathResource resource = new ClassPathResource("scripts/rate_limit_single.lua");
+      LUA_SCRIPT = new String(resource.getContentAsByteArray(), StandardCharsets.UTF_8);
+    } catch (IOException e) {
+      throw new IllegalStateException("Failed to load rate limit Lua script", e);
+    }
+  }
+
+  @jakarta.annotation.PostConstruct
+  public void init() {
+    rScript = redissonClient.getScript(StringCodec.INSTANCE);
+    loadScript();
+  }
+
+  private void loadScript() {
+    this.luaScriptSha = rScript.scriptLoad(LUA_SCRIPT);
+    log.info("Rate limit Lua script loaded: sha1={}", luaScriptSha);
+  }
+
+  @Around("@annotation(docmind.common.annotation.RateLimit) || "
+      + "@annotation(docmind.common.annotation.RateLimit.Container)")
+  public Object around(ProceedingJoinPoint joinPoint) throws Throwable {
+    MethodSignature signature = (MethodSignature) joinPoint.getSignature();
+    Method method = signature.getMethod();
+    String className = method.getDeclaringClass().getSimpleName();
+    String methodName = method.getName();
+
+    RateLimit[] rules = method.getAnnotationsByType(RateLimit.class);
+    long nowMs = System.currentTimeMillis();
+    String requestId = UUID.randomUUID().toString();
+
+    for (RateLimit rule : rules) {
+      long intervalMs = calculateIntervalMs(rule.interval(), rule.timeUnit());
+      String key = generateKey(className, methodName, rule.dimension());
+
+      Long result = executeRateLimitScript(key, nowMs, requestId, intervalMs, rule.count());
+
+      if (result == null || result == 0) {
+        return handleRateLimitExceeded(joinPoint, rule, key);
+      }
+    }
+
+    return joinPoint.proceed();
+  }
+
+  private Long executeRateLimitScript(
+      String key,
+      long nowMs,
+      String requestId,
+      long intervalMs,
+      double count
+  ) {
+    List<Object> keysList = Collections.singletonList(key);
+    Object[] args = {
+        String.valueOf(nowMs),
+        String.valueOf(1),
+        String.valueOf(intervalMs),
+        String.valueOf(count),
+        requestId
+    };
+
+    try {
+      Object resultObj = rScript.evalSha(
+          RScript.Mode.READ_WRITE,
+          luaScriptSha,
+          RScript.ReturnType.VALUE,
+          keysList,
+          args
+      );
+      return convertToLong(resultObj);
+    } catch (org.redisson.client.RedisException e) {
+      if (e.getMessage() != null && e.getMessage().contains("NOSCRIPT")) {
+        loadScript();
+        Object resultObj = rScript.evalSha(
+            RScript.Mode.READ_WRITE,
+            luaScriptSha,
+            RScript.ReturnType.VALUE,
+            keysList,
+            args
+        );
+        return convertToLong(resultObj);
+      }
+      throw e;
+    }
+  }
+
+  private long calculateIntervalMs(long interval, RateLimit.TimeUnit unit) {
+    return switch (unit) {
+      case MILLISECONDS -> interval;
+      case SECONDS -> interval * 1000;
+      case MINUTES -> interval * 60 * 1000;
+      case HOURS -> interval * 3600 * 1000;
+      case DAYS -> interval * 86400 * 1000;
+    };
+  }
+
+  private Long convertToLong(Object obj) {
+    if (obj instanceof Number n) {
+      return n.longValue();
+    }
+    if (obj instanceof String s) {
+      try {
+        return Long.parseLong(s);
+      } catch (NumberFormatException e) {
+        log.warn("Failed to convert string to Long: value={}", obj);
+        return null;
+      }
+    }
+    log.warn("Unsupported Long conversion type: type={}",
+        obj != null ? obj.getClass().getName() : "null");
+    return null;
+  }
+
+  private String generateKey(String className, String methodName, RateLimit.Dimension dimension) {
+    String hashTag = "{" + className + ":" + methodName + "}";
+    String keyPrefix = "ratelimit:" + hashTag;
+
+    return switch (dimension) {
+      case GLOBAL -> keyPrefix + ":global";
+      case IP -> keyPrefix + ":ip:" + getClientIp();
+      case USER -> keyPrefix + ":user:" + getCurrentUserId();
+    };
+  }
+
+  private Object handleRateLimitExceeded(
+      ProceedingJoinPoint joinPoint,
+      RateLimit rateLimit,
+      String key
+  ) throws Throwable {
+    String methodName = joinPoint.getSignature().getName();
+
+    if (rateLimit.fallback() != null && !rateLimit.fallback().isEmpty()) {
+      try {
+        Method fallbackMethod = findFallbackMethod(joinPoint, rateLimit.fallback());
+        if (fallbackMethod != null) {
+          log.debug("Rate limit exceeded. Invoking fallback: {}.{} -> {}",
+              joinPoint.getTarget().getClass().getSimpleName(),
+              methodName,
+              rateLimit.fallback());
+          if (fallbackMethod.getParameterCount() > 0) {
+            return fallbackMethod.invoke(joinPoint.getTarget(), joinPoint.getArgs());
+          }
+          return fallbackMethod.invoke(joinPoint.getTarget());
+        }
+      } catch (Exception e) {
+        log.error("Fallback method failed: {}", rateLimit.fallback(), e);
+      }
+    }
+
+    log.debug("Rate limit exceeded. Rejecting request: key={}, count={} per {} {}",
+        key, rateLimit.count(), rateLimit.interval(), rateLimit.timeUnit());
+    throw new RateLimitExceededException("Too many requests. Please try again later.");
+  }
+
+  private Method findFallbackMethod(ProceedingJoinPoint joinPoint, String fallbackName) {
+    Class<?> targetClass = joinPoint.getTarget().getClass();
+    MethodSignature signature = (MethodSignature) joinPoint.getSignature();
+    Class<?>[] parameterTypes = signature.getParameterTypes();
+
+    try {
+      Method method = targetClass.getDeclaredMethod(fallbackName, parameterTypes);
+      method.setAccessible(true);
+      return method;
+    } catch (NoSuchMethodException e) {
+      try {
+        Method method = targetClass.getDeclaredMethod(fallbackName);
+        method.setAccessible(true);
+        return method;
+      } catch (NoSuchMethodException ex) {
+        log.warn("Fallback method not found: {}.{}",
+            targetClass.getSimpleName(), fallbackName);
+        return null;
+      }
+    }
+  }
+
+  private String getClientIp() {
+    ServletRequestAttributes attributes =
+        (ServletRequestAttributes) RequestContextHolder.getRequestAttributes();
+    if (attributes == null) {
+      return "unknown";
+    }
+
+    HttpServletRequest request = attributes.getRequest();
+    String ip = request.getHeader("X-Forwarded-For");
+
+    if (ip == null || ip.isEmpty() || "unknown".equalsIgnoreCase(ip)) {
+      ip = request.getHeader("X-Real-IP");
+    }
+    if (ip == null || ip.isEmpty() || "unknown".equalsIgnoreCase(ip)) {
+      ip = request.getHeader("Proxy-Client-IP");
+    }
+    if (ip == null || ip.isEmpty() || "unknown".equalsIgnoreCase(ip)) {
+      ip = request.getHeader("WL-Proxy-Client-IP");
+    }
+    if (ip == null || ip.isEmpty() || "unknown".equalsIgnoreCase(ip)) {
+      ip = request.getRemoteAddr();
+    }
+
+    if (ip != null && ip.contains(",")) {
+      ip = ip.split(",")[0].trim();
+    }
+
+    return ip != null ? ip : "unknown";
+  }
+
+  private String getCurrentUserId() {
+    ServletRequestAttributes attributes =
+        (ServletRequestAttributes) RequestContextHolder.getRequestAttributes();
+    if (attributes == null) {
+      return "anonymous";
+    }
+
+    HttpServletRequest request = attributes.getRequest();
+
+    Object userId = request.getAttribute("userId");
+    if (userId != null) {
+      return userId.toString();
+    }
+
+    userId = request.getHeader("X-User-Id");
+    if (userId != null) {
+      return userId.toString();
+    }
+
+    return "anonymous";
+  }
+}

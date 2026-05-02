@@ -1,4 +1,4 @@
-import {AnimatePresence, motion} from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
 
 export interface ConfirmDialogProps {
   open: boolean;
@@ -25,21 +25,20 @@ export default function ConfirmDialog({
   onCancel,
   loading = false,
   customContent,
-  hideButtons = false
+  hideButtons = false,
 }: ConfirmDialogProps) {
   if (!open) return null;
 
   const variantStyles = {
     danger: 'bg-gradient-to-r from-red-500 to-red-600 hover:from-red-600 hover:to-red-700',
     primary: 'bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700',
-    warning: 'bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600'
+    warning: 'bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600',
   };
 
   return (
     <AnimatePresence>
       {open && (
         <>
-          {/* 背景遮罩 */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -48,7 +47,6 @@ export default function ConfirmDialog({
             className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50"
           />
 
-          {/* 对话框 */}
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
             <motion.div
               initial={{ opacity: 0, scale: 0.95, y: 20 }}
@@ -57,13 +55,9 @@ export default function ConfirmDialog({
               onClick={(e) => e.stopPropagation()}
               className="bg-white dark:bg-slate-800 rounded-2xl shadow-2xl max-w-md w-full p-6"
             >
-              {/* 标题 */}
-                <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-4">
-                {title}
-              </h3>
+              <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-4">{title}</h3>
 
-              {/* 内容 */}
-                <div className="text-slate-600 dark:text-slate-300 mb-6">
+              <div className="text-slate-600 dark:text-slate-300 mb-6">
                 {typeof message === 'string' ? (
                   message && <p className="whitespace-pre-line">{message}</p>
                 ) : (
@@ -72,7 +66,6 @@ export default function ConfirmDialog({
                 {customContent}
               </div>
 
-              {/* 按钮 */}
               {!hideButtons && (
                 <div className="flex gap-3 justify-end">
                   <motion.button
@@ -96,7 +89,7 @@ export default function ConfirmDialog({
                         <motion.span
                           className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full"
                           animate={{ rotate: 360 }}
-                          transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
+                          transition={{ duration: 1, repeat: Infinity, ease: 'linear' }}
                         />
                         处理中...
                       </span>
@@ -113,4 +106,3 @@ export default function ConfirmDialog({
     </AnimatePresence>
   );
 }
-

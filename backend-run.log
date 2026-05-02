@@ -1,0 +1,2064 @@
+[INFO] Scanning for projects...
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/maven-metadata.xml
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/cyclonedx/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/cyclonedx/maven-metadata.xml
+Progress (1): 243 BProgress (2): 243 B | 249 B                           Downloaded from central: https://repo.maven.apache.org/maven2/org/cyclonedx/maven-metadata.xml (243 B at 139 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/flywaydb/maven-metadata.xml
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/maven-metadata.xml (249 B at 142 B/s)
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/flywaydb/maven-metadata.xml
+Progress (1): 234 B                   Downloaded from central: https://repo.maven.apache.org/maven2/org/flywaydb/maven-metadata.xml (234 B at 903 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/maven-metadata.xml
+Progress (1): 255 B                   Downloaded from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/maven-metadata.xml (255 B at 955 B/s)
+Downloading from spring-milestones: https://repo.spring.io/milestone/io/github/git-commit-id/maven-metadata.xml
+Progress (1): 317 B                   Downloading from central: https://repo.maven.apache.org/maven2/org/jooq/maven-metadata.xml
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/jooq/maven-metadata.xml
+Downloaded from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/maven-metadata.xml (317 B at 50 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/maven-metadata.xml
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/jetbrains/kotlin/maven-metadata.xml
+Progress (1): 375 B                   Downloaded from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/maven-metadata.xml (375 B at 1.3 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/liquibase/maven-metadata.xml
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/liquibase/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/graalvm/buildtools/maven-metadata.xml
+Progress (1): 398 B                   Downloaded from central: https://repo.maven.apache.org/maven2/org/jooq/maven-metadata.xml (398 B at 1.1 kB/s)
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/graalvm/buildtools/maven-metadata.xml
+Progress (1): 394 B                   Downloaded from central: https://repo.maven.apache.org/maven2/org/liquibase/maven-metadata.xml (394 B at 1.5 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml
+Progress (1): 4.6 kBProgress (1): 9.7 kBProgress (1): 14 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml (14 kB at 55 kB/s)
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/mojo/maven-metadata.xml
+Progress (1): 3.1 kBProgress (1): 7.7 kBProgress (1): 12 kB Progress (1): 17 kBProgress (1): 20 kBProgress (1): 21 kB                   Progress (2): 21 kB | 242 B                           Downloaded from central: https://repo.maven.apache.org/maven2/org/graalvm/buildtools/maven-metadata.xml (242 B at 318 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml (21 kB at 40 kB/s)
+[INFO] 
+[INFO] --------------------------< com.docmind:app >---------------------------
+[INFO] Building docmind 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.1:run (default-cli) > test-compile @ app >>>
+[INFO] 
+[INFO] --- properties:1.2.1:read-project-properties (load-dotenv) @ app ---
+[WARNING] Unknown properties resource extension: 'env' assume as: 'properties'
+[INFO] Loading 31 properties from File: C:\Users\Zpl\project\docmind\.env
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ app ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 7 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ app ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ app ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ app ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.1:run (default-cli) < test-compile @ app <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.1:run (default-cli) @ app ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.1)
+
+2026-04-30T20:31:49.949+08:00  INFO 15364 --- [docmind] [           main] docmind.App                              : Starting App using Java 25.0.1 with PID 15364 (C:\Users\Zpl\project\docmind\app\target\classes started by Zpl in C:\Users\Zpl\project\docmind\app)
+2026-04-30T20:31:49.953+08:00  INFO 15364 --- [docmind] [           main] docmind.App                              : No active profile set, falling back to 1 default profile: "default"
+2026-04-30T20:31:49.953+08:00 DEBUG 15364 --- [docmind] [           main] o.s.boot.SpringApplication               : Loading source class docmind.App
+2026-04-30T20:31:49.991+08:00 DEBUG 15364 --- [docmind] [           main] ConfigServletWebServerApplicationContext : Refreshing org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@56102e1c
+2026-04-30T20:31:50.824+08:00 DEBUG 15364 --- [docmind] [           main] ySourcesPropertyResolver$DefaultResolver : Found key 'POSTGRES_HOST' in PropertySource 'Config resource 'file [..\.env]' via location 'optional:file:../.env[.properties]'' with value of type String
+2026-04-30T20:31:50.824+08:00 DEBUG 15364 --- [docmind] [           main] ySourcesPropertyResolver$DefaultResolver : Found key 'POSTGRES_PORT' in PropertySource 'Config resource 'file [..\.env]' via location 'optional:file:../.env[.properties]'' with value of type String
+2026-04-30T20:31:50.824+08:00 DEBUG 15364 --- [docmind] [           main] ySourcesPropertyResolver$DefaultResolver : Found key 'POSTGRES_DB' in PropertySource 'Config resource 'file [..\.env]' via location 'optional:file:../.env[.properties]'' with value of type String
+2026-04-30T20:31:51.063+08:00  INFO 15364 --- [docmind] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-30T20:31:51.063+08:00  INFO 15364 --- [docmind] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-30T20:31:51.074+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.a.AutoConfigurationPackages        : @EnableAutoConfiguration was declared on a class in the package 'docmind'. Automatic @Repository and @Entity scanning is enabled.
+2026-04-30T20:31:51.267+08:00  INFO 15364 --- [docmind] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 198 ms. Found 3 JPA repository interfaces.
+2026-04-30T20:31:51.283+08:00  INFO 15364 --- [docmind] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-30T20:31:51.284+08:00  INFO 15364 --- [docmind] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-30T20:31:51.298+08:00  INFO 15364 --- [docmind] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface docmind.modules.knowledgebase.repository.KnowledgeBaseRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-30T20:31:51.299+08:00  INFO 15364 --- [docmind] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface docmind.modules.knowledgebase.repository.RagChatMessageRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-30T20:31:51.299+08:00  INFO 15364 --- [docmind] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface docmind.modules.knowledgebase.repository.RagChatSessionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-30T20:31:51.299+08:00  INFO 15364 --- [docmind] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-04-30T20:31:51.704+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : Code archive: C:\Users\Zpl\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.1\spring-boot-web-server-4.0.1.jar
+2026-04-30T20:31:51.705+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : Code archive: C:\Users\Zpl\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.1\spring-boot-web-server-4.0.1.jar
+2026-04-30T20:31:51.705+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : None of the document roots [src/main/webapp, public, static] point to a directory and will be ignored.
+2026-04-30T20:31:51.723+08:00  INFO 15364 --- [docmind] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-30T20:31:51.735+08:00  INFO 15364 --- [docmind] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-30T20:31:51.736+08:00  INFO 15364 --- [docmind] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-04-30T20:31:51.798+08:00 DEBUG 15364 --- [docmind] [           main] b.w.c.s.WebApplicationContextInitializer : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2026-04-30T20:31:51.798+08:00  INFO 15364 --- [docmind] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1807 ms
+2026-04-30T20:31:51.818+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105, corsFilter urls=[/*] order=2147483647
+2026-04-30T20:31:51.819+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
+2026-04-30T20:31:51.833+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.s.f.OrderedRequestContextFilter    : Filter 'requestContextFilter' configured for use
+2026-04-30T20:31:51.834+08:00 DEBUG 15364 --- [docmind] [           main] o.springframework.web.filter.CorsFilter  : Filter 'corsFilter' configured for use
+2026-04-30T20:31:51.835+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.s.f.OrderedCharacterEncodingFilter : Filter 'characterEncodingFilter' configured for use
+2026-04-30T20:31:51.835+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.s.filter.OrderedFormContentFilter  : Filter 'formContentFilter' configured for use
+2026-04-30T20:31:51.906+08:00  INFO 15364 --- [docmind] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-30T20:31:51.953+08:00  INFO 15364 --- [docmind] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-04-30T20:31:52.281+08:00  INFO 15364 --- [docmind] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-30T20:31:52.305+08:00  INFO 15364 --- [docmind] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-30T20:31:52.400+08:00  INFO 15364 --- [docmind] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5f93ec02
+2026-04-30T20:31:52.402+08:00  INFO 15364 --- [docmind] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-30T20:31:52.430+08:00  WARN 15364 --- [docmind] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-30T20:31:52.452+08:00  INFO 15364 --- [docmind] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/docmind]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.13
+	Default catalog/schema: docmind/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-30T20:31:53.299+08:00  INFO 15364 --- [docmind] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-30T20:31:53.369+08:00  INFO 15364 --- [docmind] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-30T20:31:53.393+08:00  INFO 15364 --- [docmind] [           main] d.common.ai.AgentUtilsConfiguration      : AgentUtils SkillsTool enabled: skillsRoot=classpath:skills, configured=classpath:skills
+2026-04-30T20:31:53.667+08:00  INFO 15364 --- [docmind] [           main] org.redisson.Version                     : Redisson 4.0.0
+2026-04-30T20:31:53.944+08:00  INFO 15364 --- [docmind] [isson-netty-1-5] o.redisson.connection.ConnectionsHolder  : 1 connections initialized for localhost/127.0.0.1:6379
+2026-04-30T20:31:53.965+08:00  INFO 15364 --- [docmind] [sson-netty-1-24] o.redisson.connection.ConnectionsHolder  : 10 connections initialized for localhost/127.0.0.1:6379
+2026-04-30T20:31:54.020+08:00  INFO 15364 --- [docmind] [           main] docmind.common.aspect.RateLimitAspect    : Rate limit Lua script loaded: sha1=1d62884fd45dc13fed733c5d74a41823a7428239
+2026-04-30T20:31:54.681+08:00  INFO 15364 --- [docmind] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-30T20:31:55.573+08:00  INFO 15364 --- [docmind] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-04-30T20:31:55.575+08:00  INFO 15364 --- [docmind] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-04-30T20:31:55.575+08:00  INFO 15364 --- [docmind] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled false
+2026-04-30T20:31:55.575+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : Executing SQL statement [CREATE EXTENSION IF NOT EXISTS vector]
+2026-04-30T20:31:55.579+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : SQLWarning ignored: SQL state '42710', error code '0', message [extension "vector" already exists, skipping]
+2026-04-30T20:31:55.580+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : Executing SQL statement [CREATE EXTENSION IF NOT EXISTS hstore]
+2026-04-30T20:31:55.582+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : SQLWarning ignored: SQL state '42710', error code '0', message [extension "hstore" already exists, skipping]
+2026-04-30T20:31:55.582+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : Executing SQL statement [CREATE EXTENSION IF NOT EXISTS "uuid-ossp"]
+2026-04-30T20:31:55.583+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : SQLWarning ignored: SQL state '42710', error code '0', message [extension "uuid-ossp" already exists, skipping]
+2026-04-30T20:31:55.583+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : Executing SQL statement [CREATE SCHEMA IF NOT EXISTS public]
+2026-04-30T20:31:55.584+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : SQLWarning ignored: SQL state '42P06', error code '0', message [schema "public" already exists, skipping]
+2026-04-30T20:31:55.584+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : Executing SQL statement [CREATE TABLE IF NOT EXISTS public.vector_store (
+	id uuid DEFAULT uuid_generate_v4() PRIMARY KEY,
+	content text,
+	metadata json,
+	embedding vector(1024)
+)
+]
+2026-04-30T20:31:55.585+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : SQLWarning ignored: SQL state '42P07', error code '0', message [relation "vector_store" already exists, skipping]
+2026-04-30T20:31:55.585+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : Executing SQL statement [CREATE INDEX IF NOT EXISTS spring_ai_vector_index ON public.vector_store USING HNSW (embedding vector_cosine_ops)
+]
+2026-04-30T20:31:55.587+08:00 DEBUG 15364 --- [docmind] [           main] o.s.jdbc.core.JdbcTemplate               : SQLWarning ignored: SQL state '42P07', error code '0', message [relation "spring_ai_vector_index" already exists, skipping]
+2026-04-30T20:32:01.652+08:00  INFO 15364 --- [docmind] [           main] d.common.async.AbstractStreamConsumer    : Redis Stream consumer group ready: group=vectorize-group
+2026-04-30T20:32:01.654+08:00  INFO 15364 --- [docmind] [           main] d.common.async.AbstractStreamConsumer    : knowledge-base parse/vectorization consumer started: consumerName=vectorize-consumer-f09a43e2
+2026-04-30T20:32:01.724+08:00  WARN 15364 --- [docmind] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-30T20:32:01.780+08:00 DEBUG 15364 --- [docmind] [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 28 mappings in 'requestMappingHandlerMapping'
+2026-04-30T20:32:01.807+08:00 DEBUG 15364 --- [docmind] [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**, /swagger-ui/**, /swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/**, /webjars/*swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/5.32.0/*swagger-initializer.js] in 'resourceHandlerMapping'
+2026-04-30T20:32:01.820+08:00 DEBUG 15364 --- [docmind] [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-30T20:32:01.845+08:00 DEBUG 15364 --- [docmind] [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-30T20:32:02.065+08:00  INFO 15364 --- [docmind] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-30T20:32:02.075+08:00 DEBUG 15364 --- [docmind] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+
+============================
+CONDITIONS EVALUATION REPORT
+============================
+
+
+Positive matches:
+-----------------
+
+   AopAutoConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.auto=true) matched (OnPropertyCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration matched:
+      - @ConditionalOnClass found required class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration.CglibAutoProxyConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   ApplicationAvailabilityAutoConfiguration#applicationAvailability matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.availability.ApplicationAvailability; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ChatClientAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.chat.client.ChatClient' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.chat.client.enabled=true) matched (OnPropertyCondition)
+
+   ChatClientAutoConfiguration#chatClientBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.chat.client.ChatClient$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ChatClientAutoConfiguration#chatClientBuilderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.model.chat.client.autoconfigure.ChatClientBuilderConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ChatClientAutoConfiguration.TracerNotPresentObservationConfiguration matched:
+      - @ConditionalOnMissingClass did not find unwanted class 'io.micrometer.tracing.Tracer' (OnClassCondition)
+
+   ChatMemoryAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.ai.chat.memory.ChatMemory', 'org.springframework.ai.chat.memory.ChatMemoryRepository' (OnClassCondition)
+
+   ChatMemoryAutoConfiguration#chatMemory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.chat.memory.ChatMemory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ChatMemoryAutoConfiguration#chatMemoryRepository matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.chat.memory.ChatMemoryRepository; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ChatObservationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.chat.model.ChatModel' (OnClassCondition)
+
+   ChatObservationAutoConfiguration.TracerNotPresentObservationConfiguration matched:
+      - @ConditionalOnMissingClass did not find unwanted class 'io.micrometer.tracing.Tracer' (OnClassCondition)
+
+   CodecsAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.http.codec.CodecConfigurer', 'org.springframework.web.reactive.function.client.WebClient' (OnClassCondition)
+
+   CodecsAutoConfiguration.JacksonJsonCodecConfiguration matched:
+      - @ConditionalOnClass found required class 'tools.jackson.databind.json.JsonMapper' (OnClassCondition)
+      - @ConditionalOnProperty (spring.http.codecs.preferred-json-mapper=jackson) matched (OnPropertyCondition)
+
+   CodecsAutoConfiguration.JacksonJsonCodecConfiguration#jacksonCodecCustomizer matched:
+      - @ConditionalOnBean (types: tools.jackson.databind.json.JsonMapper; SearchStrategy: all) found bean 'jacksonJsonMapper' (OnBeanCondition)
+
+   DataJpaRepositoriesAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.jpa.repository.JpaRepository' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.data.jpa.repositories.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: javax.sql.DataSource; SearchStrategy: all) found bean 'dataSource'; @ConditionalOnMissingBean (types: org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean,org.springframework.data.jpa.repository.config.JpaRepositoryConfigExtension; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataRedisAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.redis.core.RedisOperations' (OnClassCondition)
+
+   DataRedisAutoConfiguration#redisConnectionDetails matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.data.redis.autoconfigure.DataRedisConnectionDetails; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataRedisReactiveAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.data.redis.connection.ReactiveRedisConnectionFactory', 'org.springframework.data.redis.core.ReactiveRedisTemplate', 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   DataRedisReactiveAutoConfiguration#reactiveRedisTemplate matched:
+      - @ConditionalOnBean (types: org.springframework.data.redis.connection.ReactiveRedisConnectionFactory; SearchStrategy: all) found bean 'redissonConnectionFactory'; @ConditionalOnMissingBean (names: reactiveRedisTemplate; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataRedisReactiveAutoConfiguration#reactiveStringRedisTemplate matched:
+      - @ConditionalOnBean (types: org.springframework.data.redis.connection.ReactiveRedisConnectionFactory; SearchStrategy: all) found bean 'redissonConnectionFactory'; @ConditionalOnMissingBean (names: reactiveStringRedisTemplate; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataRedisRepositoriesAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.redis.repository.configuration.EnableRedisRepositories' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.data.redis.repositories.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springframework.data.redis.connection.RedisConnectionFactory; SearchStrategy: all) found bean 'redissonConnectionFactory'; @ConditionalOnMissingBean (types: org.springframework.data.redis.repository.support.RedisRepositoryFactoryBean; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: ?; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSourceConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on DataSourceAutoConfiguration.PooledDataSourceCondition.PooledDataSourceAvailable PooledDataSource found supported DataSource; NestedCondition on DataSourceAutoConfiguration.PooledDataSourceCondition.ExplicitType @ConditionalOnProperty (spring.datasource.type) did not find property 'spring.datasource.type' (DataSourceAutoConfiguration.PooledDataSourceCondition)
+      - @ConditionalOnMissingBean (types: javax.sql.DataSource,javax.sql.XADataSource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSourceConfiguration#jdbcConnectionDetails matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.jdbc.autoconfigure.JdbcConnectionDetails; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceConfiguration.Hikari matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+      - @ConditionalOnProperty (spring.datasource.type=com.zaxxer.hikari.HikariDataSource) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: javax.sql.DataSource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceInitializationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.jdbc.datasource.init.DatabasePopulator' (OnClassCondition)
+      - SQL InitializationDatabase Initialization default value is EMBEDDED (OnSqlInitializationCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource'; @ConditionalOnMissingBean (types: org.springframework.boot.sql.autoconfigure.init.ApplicationScriptDatabaseInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.HikariPoolDataSourceMetadataProviderConfiguration matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate', 'org.springframework.transaction.TransactionManager' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration.JdbcTransactionManagerConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   DataWebAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.data.web.PageableHandlerMethodArgumentResolver', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.PageableHandlerMethodArgumentResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#pageableCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.PageableHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#sortCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SortHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataWebAutoConfiguration#springDataWebSettings matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SpringDataWebSettings; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRegistration' (OnClassCondition)
+      - Default DispatcherServlet did not find dispatcher servlet beans (DispatcherServletAutoConfiguration.DefaultDispatcherServletCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletRegistrationConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRegistration' (OnClassCondition)
+      - DispatcherServlet Registration did not find servlet registration bean (DispatcherServletAutoConfiguration.DispatcherServletRegistrationCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletRegistrationConfiguration#dispatcherServletRegistration matched:
+      - @ConditionalOnBean (names: dispatcherServlet types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) found bean 'dispatcherServlet' (OnBeanCondition)
+
+   EmbeddingObservationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.embedding.EmbeddingModel' (OnClassCondition)
+
+   ErrorMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ErrorMvcAutoConfiguration#basicErrorController matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.error.ErrorController; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration#errorAttributes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.error.ErrorAttributes; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.DefaultErrorViewResolverConfiguration#conventionErrorViewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) found bean 'dispatcherServlet'; @ConditionalOnMissingBean (types: org.springframework.boot.webmvc.autoconfigure.error.ErrorViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.web.error.whitelabel.enabled=true) matched (OnPropertyCondition)
+      - ErrorTemplate Missing did not find error template view (ErrorMvcAutoConfiguration.ErrorTemplateMissingCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#beanNameViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#defaultErrorView matched:
+      - @ConditionalOnMissingBean (names: error; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HibernateJpaAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean', 'jakarta.persistence.EntityManager', 'org.hibernate.engine.spi.SessionImplementor' (OnClassCondition)
+
+   HibernateJpaConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   HttpClientAutoConfiguration#httpClientSettings matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.http.client.HttpClientSettings; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpEncodingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.filter.CharacterEncodingFilter' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (spring.servlet.encoding.enabled=true) matched (OnPropertyCondition)
+
+   HttpEncodingAutoConfiguration#characterEncodingFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.CharacterEncodingFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpMessageConvertersAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.HttpMessageConverter' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition.ReactiveWebApplication not a reactive web application (HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition)
+
+   HttpMessageConvertersAutoConfiguration.StringHttpMessageConverterConfiguration#stringHttpMessageConvertersCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.StringHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ImageObservationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.image.ImageModel' (OnClassCondition)
+
+   ImageObservationAutoConfiguration.TracerNotPresentObservationConfiguration matched:
+      - @ConditionalOnMissingClass did not find unwanted class 'io.micrometer.tracing.Tracer' (OnClassCondition)
+
+   ImperativeHttpClientAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.client.ClientHttpRequestFactory' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on NotReactiveWebApplicationCondition.ReactiveWebApplication not a reactive web application (NotReactiveWebApplicationCondition)
+
+   ImperativeHttpClientAutoConfiguration#clientHttpRequestFactory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.client.ClientHttpRequestFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ImperativeHttpClientAutoConfiguration#clientHttpRequestFactoryBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.http.client.ClientHttpRequestFactoryBuilder<?>; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'tools.jackson.databind.json.JsonMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration#jacksonJsonMapper matched:
+      - @ConditionalOnMissingBean (types: tools.jackson.databind.json.JsonMapper; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration#jsonMapperBuilder matched:
+      - @ConditionalOnMissingBean (types: tools.jackson.databind.json.JsonMapper$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration.JsonProblemDetailsConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.ProblemDetail' (OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonJsonHttpMessageConverterConfiguration matched:
+      - @ConditionalOnClass found required class 'tools.jackson.databind.json.JsonMapper' (OnClassCondition)
+      - @ConditionalOnProperty (spring.http.converters.preferred-json-mapper=jackson) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: tools.jackson.databind.json.JsonMapper; SearchStrategy: all) found bean 'jacksonJsonMapper' (OnBeanCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonJsonHttpMessageConverterConfiguration#jacksonJsonHttpMessageConvertersCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.json.JacksonJsonHttpMessageConverter ignored: ?; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JdbcClientAutoConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate; SearchStrategy: all) found a single bean 'namedParameterJdbcTemplate'; @ConditionalOnMissingBean (types: org.springframework.jdbc.core.simple.JdbcClient; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JdbcTemplateAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate' (OnClassCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   JdbcTemplateConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.jdbc.core.JdbcOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean,jakarta.persistence.EntityManagerFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactoryBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.jpa.EntityManagerFactoryBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#jpaVendorAdapter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.JpaVendorAdapter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#transactionManager matched:
+      - @ConditionalOnMissingBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.JpaWebConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (spring.jpa.open-in-view=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.support.OpenEntityManagerInViewInterceptor,org.springframework.orm.jpa.support.OpenEntityManagerInViewFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTypesConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean,jakarta.persistence.EntityManagerFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTypesConfiguration#persistenceManagedTypes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.persistenceunit.PersistenceManagedTypes; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JtaAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.transaction.Transaction' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.jta.enabled=true) matched (OnPropertyCondition)
+
+   LifecycleAutoConfiguration#defaultLifecycleProcessor matched:
+      - @ConditionalOnMissingBean (names: lifecycleProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.multipart.support.StandardServletMultipartResolver', 'jakarta.servlet.MultipartConfigElement' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (spring.servlet.multipart.enabled=true) matched (OnPropertyCondition)
+
+   MultipartAutoConfiguration#multipartConfigElement matched:
+      - @ConditionalOnMissingBean (types: jakarta.servlet.MultipartConfigElement; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration#multipartResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.multipart.MultipartResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   NamedParameterJdbcTemplateConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.jdbc.core.JdbcTemplate; SearchStrategy: all) found a single bean 'jdbcTemplate'; @ConditionalOnMissingBean (types: org.springframework.jdbc.core.namedparam.NamedParameterJdbcOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   NettyAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'io.netty.util.NettyRuntime' (OnClassCondition)
+
+   OpenAiAudioSpeechAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.openai.api.OpenAiApi' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.model.audio.speech=openai) matched (OnPropertyCondition)
+
+   OpenAiAudioSpeechAutoConfiguration#openAiAudioSpeechModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiAudioSpeechModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiAudioTranscriptionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.openai.api.OpenAiApi' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.model.audio.transcription=openai) matched (OnPropertyCondition)
+
+   OpenAiAudioTranscriptionAutoConfiguration#openAiAudioTranscriptionModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiAudioTranscriptionModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiChatAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.openai.api.OpenAiApi' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.model.chat=openai) matched (OnPropertyCondition)
+
+   OpenAiChatAutoConfiguration#openAiApi matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.api.OpenAiApi; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiChatAutoConfiguration#openAiChatModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiChatModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiEmbeddingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.openai.api.OpenAiApi' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.model.embedding=openai) matched (OnPropertyCondition)
+
+   OpenAiEmbeddingAutoConfiguration#openAiEmbeddingModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiEmbeddingModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiImageAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.openai.api.OpenAiApi' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.model.image=openai) matched (OnPropertyCondition)
+
+   OpenAiImageAutoConfiguration#openAiImageModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiImageModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiModerationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.openai.api.OpenAiApi' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.model.moderation=openai) matched (OnPropertyCondition)
+
+   OpenAiModerationAutoConfiguration#openAiModerationModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiModerationModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   PersistenceExceptionTranslationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor' (OnClassCondition)
+
+   PersistenceExceptionTranslationAutoConfiguration#persistenceExceptionTranslationPostProcessor matched:
+      - @ConditionalOnBooleanProperty (spring.persistence.exceptiontranslation.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   PgVectorStoreAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.ai.vectorstore.pgvector.PgVectorStore', 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.vectorstore.type=pgvector) matched (OnPropertyCondition)
+
+   PgVectorStoreAutoConfiguration#pgVectorStoreBatchingStrategy matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.embedding.BatchingStrategy; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   PgVectorStoreAutoConfiguration#vectorStore matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.vectorstore.pgvector.PgVectorStore; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   PropertyPlaceholderAutoConfiguration#propertySourcesPlaceholderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.context.support.PropertySourcesPlaceholderConfigurer; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ReactiveHttpClientAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.http.client.reactive.ClientHttpConnector', 'reactor.core.publisher.Mono' (OnClassCondition)
+      - Detected ClientHttpConnectorBuilder (ConditionalOnClientHttpConnectorBuilderDetection)
+
+   ReactiveHttpClientAutoConfiguration#clientHttpConnector matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.client.reactive.ClientHttpConnector; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ReactiveHttpClientAutoConfiguration#clientHttpConnectorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.http.client.reactive.ClientHttpConnectorBuilder<?>; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RedissonAutoConfigurationV4 matched:
+      - @ConditionalOnClass found required classes 'org.redisson.Redisson', 'org.springframework.data.redis.core.RedisOperations', 'org.springframework.boot.data.redis.autoconfigure.DataRedisAutoConfiguration' (OnClassCondition)
+
+   RedissonAutoConfigurationV4#redisTemplate matched:
+      - @ConditionalOnMissingBean (names: redisTemplate; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RedissonAutoConfigurationV4#redisson matched:
+      - @ConditionalOnMissingBean (types: org.redisson.api.RedissonClient; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RedissonAutoConfigurationV4#redissonConnectionFactory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.redis.connection.RedisConnectionFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RedissonAutoConfigurationV4#redissonReactive matched:
+      - @ConditionalOnMissingBean (types: org.redisson.api.RedissonReactiveClient; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RedissonAutoConfigurationV4#redissonRxJava matched:
+      - @ConditionalOnMissingBean (types: org.redisson.api.RedissonRxClient; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RedissonAutoConfigurationV4#stringRedisTemplate matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.redis.core.StringRedisTemplate; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.client.RestClient' (OnClassCondition)
+
+   RestClientAutoConfiguration#restClientBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.client.RestClient$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration#restClientBuilderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.restclient.autoconfigure.RestClientBuilderConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration#restClientSsl matched:
+      - @ConditionalOnBean (types: org.springframework.boot.ssl.SslBundles; SearchStrategy: all) found bean 'sslBundleRegistry'; @ConditionalOnMissingBean (types: org.springframework.boot.restclient.autoconfigure.RestClientSsl; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration.HttpMessageConvertersConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.HttpMessageConverters' (OnClassCondition)
+
+   RestTemplateAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.web.client.RestTemplate', 'org.springframework.http.converter.HttpMessageConverters' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on NotReactiveWebApplicationCondition.ReactiveWebApplication not a reactive web application (NotReactiveWebApplicationCondition)
+
+   RestTemplateAutoConfiguration#restTemplateBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.restclient.RestTemplateBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringAiRetryAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.retry.RetryUtils' (OnClassCondition)
+
+   SpringAiRetryAutoConfiguration#responseErrorHandler matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.client.ResponseErrorHandler; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringAiRetryAutoConfiguration#retryTemplate matched:
+      - @ConditionalOnMissingBean (types: org.springframework.core.retry.RetryTemplate; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfigProperties matched:
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocConfiguration matched:
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+
+   SpringDocConfiguration#fileSupportConverter matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.FileSupportConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#globalOpenApiCustomizer matched:
+      - @ConditionalOnMissingBean (names: globalOpenApiCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#initExtraSchemas matched:
+      - @ConditionalOnProperty (springdoc.enable-extra-schemas) matched (OnPropertyCondition)
+
+   SpringDocConfiguration#methodParameterPojoExtractor matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.extractor.MethodParameterPojoExtractor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#openAPIBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.OpenAPIService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#operationBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.OperationService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#parameterBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.GenericParameterService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#parameterObjectNamingStrategyCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.ParameterObjectNamingStrategyCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#polymorphicModelConverter matched:
+      - @ConditionalOnProperty (springdoc.model-converters.polymorphic-converter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.PolymorphicModelConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#requestBodyBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.RequestBodyService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#responseSupportConverter matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.ResponseSupportConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#schemaPropertyDeprecatingConverter matched:
+      - @ConditionalOnProperty (springdoc.model-converters.deprecating-converter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.SchemaPropertyDeprecatingConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#schemaUtils matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.utils.SchemaUtils; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#securityParser matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.SecurityService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#springDocAppInitializer matched:
+      - @ConditionalOnMissingBean (names: springDocAppInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#springDocCustomizers matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.SpringDocCustomizers; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#springDocProviders matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.providers.SpringDocProviders; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#springdocObjectMapperProvider matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.providers.ObjectMapperProvider; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration.QuerydslProvider matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.querydsl.binding.QuerydslBindingsFactory' (OnClassCondition)
+
+   SpringDocConfiguration.QuerydslProvider#queryDslQuerydslPredicateOperationCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.QuerydslPredicateOperationCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration.SpringDocSpringDataWebPropertiesProvider matched:
+      - @ConditionalOnClass found required class 'org.springframework.boot.data.autoconfigure.web.DataWebProperties' (OnClassCondition)
+
+   SpringDocConfiguration.SpringDocSpringDataWebPropertiesProvider#springDataWebPropertiesProvider matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.providers.SpringDataWebPropertiesProvider; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration.SpringDocWebFluxSupportConfiguration matched:
+      - @ConditionalOnClass found required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   SpringDocConfiguration.SpringDocWebFluxSupportConfiguration#webFluxSupportConverter matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.WebFluxSupportConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration.WebConversionServiceConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.boot.autoconfigure.web.format.WebConversionService' (OnClassCondition)
+
+   SpringDocPageableConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.domain.Pageable' (OnClassCondition)
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocPageableConfiguration#dataRestDelegatingMethodParameterCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.DataRestDelegatingMethodParameterCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocPageableConfiguration#pageOpenAPIConverter matched:
+      - @ConditionalOnClass found required classes 'org.springframework.data.web.PagedModel', 'org.springframework.data.web.config.SpringDataWebSettings' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.PageOpenAPIConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocPageableConfiguration#pageableOpenAPIConverter matched:
+      - @ConditionalOnProperty (springdoc.model-converters.pageable-converter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.PageableOpenAPIConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocSortConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.domain.Sort' (OnClassCondition)
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocSortConfiguration#sortOpenAPIConverter matched:
+      - @ConditionalOnProperty (springdoc.sort-converter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.SortOpenAPIConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration matched:
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration#openApiResource matched:
+      - @ConditionalOnExpression (#{(${springdoc.use-management-port:false} == false ) and ${springdoc.enable-default-api-docs:true}}) resulted in true (OnExpressionCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.api.OpenApiWebMvcResource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration#requestBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.core.service.RequestService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration#responseBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.GenericResponseService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration#springWebProvider matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.providers.SpringWebProvider; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration.SpringDocWebMvcActuatorConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.boot.webmvc.actuate.endpoint.web.WebMvcEndpointHandlerMapping' (OnClassCondition)
+
+   SpringDocWebMvcConfiguration.SpringDocWebMvcRouterConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.function.RouterFunction' (OnClassCondition)
+
+   SpringDocWebMvcConfiguration.SpringDocWebMvcRouterConfiguration#routerFunctionProvider matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.core.providers.RouterFunctionWebMvcProvider; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebServerConfiguration.EmbeddedWebServerConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.boot.web.server.context.WebServerInitializedEvent', 'org.springframework.boot.web.server.autoconfigure.ServerProperties' (OnClassCondition)
+
+   SslAutoConfiguration#sslBundleRegistry matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.ssl.SslBundleRegistry,org.springframework.boot.ssl.SslBundles; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig matched:
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.swagger-ui.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SwaggerConfig#indexPageTransformer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerIndexTransformer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#springDocSwaggerInitializer matched:
+      - @ConditionalOnProperty (springdoc.use-management-port=false) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (names: springDocSwaggerInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#swaggerConfigResource matched:
+      - @ConditionalOnProperty (springdoc.use-management-port=false) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerConfigResource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#swaggerResourceResolver matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerResourceResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#swaggerWebMvcConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerWebMvcConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#swaggerWelcome matched:
+      - @ConditionalOnProperty (springdoc.use-management-port=false) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerWelcomeWebMvc; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerUiConfigProperties matched:
+      - @ConditionalOnProperty (springdoc.swagger-ui.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SwaggerUiOAuthProperties matched:
+      - @ConditionalOnProperty (springdoc.swagger-ui.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   TaskExecutionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor' (OnClassCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilderVirtualThreads matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found VIRTUAL (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ModelCondition @ConditionalOnProperty (spring.task.execution.mode=force) did not find property 'spring.task.execution.mode'; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ExecutorBeanCondition @ConditionalOnMissingBean (types: java.util.concurrent.Executor; SearchStrategy: all) did not find any beans (TaskExecutorConfigurations.OnExecutorCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutorVirtualThreads matched:
+      - @ConditionalOnThreading found VIRTUAL (OnThreadingCondition)
+
+   TaskExecutorConfigurations.ThreadPoolTaskExecutorBuilderConfiguration#threadPoolTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskSchedulingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskScheduler' (OnClassCondition)
+
+   TaskSchedulingAutoConfiguration#scheduledBeanLazyInitializationExcludeFilter matched:
+      - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) found bean 'org.springframework.scheduling.config.internalScheduledAnnotationProcessor' (OnBeanCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilderVirtualThreads matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found VIRTUAL (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration matched:
+      - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) found bean 'org.springframework.scheduling.config.internalScheduledAnnotationProcessor'; @ConditionalOnMissingBean (types: org.springframework.scheduling.TaskScheduler,java.util.concurrent.ScheduledExecutorService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration#taskSchedulerVirtualThreads matched:
+      - @ConditionalOnThreading found VIRTUAL (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.ThreadPoolTaskSchedulerBuilderConfiguration#threadPoolTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TomcatMetricsAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'io.micrometer.core.instrument.binder.tomcat.TomcatMetrics', 'org.apache.catalina.Manager', 'io.micrometer.core.instrument.MeterRegistry' (OnClassCondition)
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+
+   TomcatServletWebServerAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.ServletRequest', 'org.apache.catalina.startup.Tomcat', 'org.apache.coyote.UpgradeProtocol', 'org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   TomcatServletWebServerAutoConfiguration#tomcatServletWebServerFactory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.server.servlet.ServletWebServerFactory; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   TomcatWebServerConfiguration matched:
+      - @ConditionalOnWarDeployment the application is not deployed as a WAR file. (OnWarDeploymentCondition)
+
+   TomcatWebServerConfiguration#tomcatVirtualThreadsProtocolHandlerCustomizer matched:
+      - @ConditionalOnThreading found VIRTUAL (OnThreadingCondition)
+
+   TomcatWebServerConfiguration.TomcatWebSocketConfiguration matched:
+      - @ConditionalOnClass found required class 'org.apache.tomcat.websocket.server.WsSci' (OnClassCondition)
+
+   ToolCallingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.chat.model.ChatModel' (OnClassCondition)
+
+   ToolCallingAutoConfiguration#toolCallbackResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.tool.resolution.ToolCallbackResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ToolCallingAutoConfiguration#toolCallingManager matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.model.tool.ToolCallingManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ToolCallingAutoConfiguration#toolExecutionExceptionProcessor matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.tool.execution.ToolExecutionExceptionProcessor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.transaction.PlatformTransactionManager' (OnClassCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration matched:
+      - @ConditionalOnBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) found bean 'transactionManager'; @ConditionalOnMissingBean (types: org.springframework.transaction.annotation.AbstractTransactionManagementConfiguration; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration.CglibAutoProxyConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   TransactionAutoConfiguration.TransactionTemplateConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.transaction.PlatformTransactionManager; SearchStrategy: all) found a single bean 'transactionManager' (OnBeanCondition)
+
+   TransactionAutoConfiguration.TransactionTemplateConfiguration#transactionTemplate matched:
+      - @ConditionalOnMissingBean (types: org.springframework.transaction.support.TransactionOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionManagerCustomizationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.transaction.PlatformTransactionManager' (OnClassCondition)
+
+   TransactionManagerCustomizationAutoConfiguration#platformTransactionManagerCustomizers matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.transaction.autoconfigure.TransactionManagerCustomizers; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ValidationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.validation.executable.ExecutableValidator' (OnClassCondition)
+      - @ConditionalOnResource found location classpath:META-INF/services/jakarta.validation.spi.ValidationProvider (OnResourceCondition)
+
+   ValidationAutoConfiguration#defaultValidator matched:
+      - @ConditionalOnMissingBean (types: jakarta.validation.Validator; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ValidationAutoConfiguration#methodValidationPostProcessor matched:
+      - @ConditionalOnMissingBean (types: org.springframework.validation.beanvalidation.MethodValidationPostProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   VectorStoreObservationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.vectorstore.VectorStore' (OnClassCondition)
+
+   VectorStoreObservationAutoConfiguration.TracerNotPresentObservationConfiguration matched:
+      - @ConditionalOnMissingClass did not find unwanted class 'io.micrometer.tracing.Tracer' (OnClassCondition)
+
+   WebClientAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.reactive.function.client.WebClient' (OnClassCondition)
+
+   WebClientAutoConfiguration#webClientBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.reactive.function.client.WebClient$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebClientAutoConfiguration#webClientHttpConnectorCustomizer matched:
+      - @ConditionalOnBean (types: org.springframework.http.client.reactive.ClientHttpConnector; SearchStrategy: all) found bean 'clientHttpConnector' (OnBeanCondition)
+
+   WebClientAutoConfiguration#webClientSsl matched:
+      - @ConditionalOnBean (types: org.springframework.boot.ssl.SslBundles; SearchStrategy: all) found bean 'sslBundleRegistry'; @ConditionalOnMissingBean (types: org.springframework.boot.webclient.autoconfigure.WebClientSsl; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebClientAutoConfiguration.WebClientCodecsConfiguration matched:
+      - @ConditionalOnBean (types: org.springframework.boot.http.codec.CodecCustomizer; SearchStrategy: all) found beans 'jacksonCodecCustomizer', 'defaultCodecCustomizer' (OnBeanCondition)
+
+   WebClientAutoConfiguration.WebClientCodecsConfiguration#exchangeStrategiesCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.webclient.autoconfigure.WebClientCodecCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.config.annotation.WebMvcConfigurationSupport; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration#formContentFilter matched:
+      - @ConditionalOnBooleanProperty (spring.mvc.formcontent.filter.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.FormContentFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#flashMapManager matched:
+      - @ConditionalOnMissingBean (names: flashMapManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#localeResolver matched:
+      - @ConditionalOnMissingBean (names: localeResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#viewNameTranslator matched:
+      - @ConditionalOnMissingBean (names: viewNameTranslator; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.ResourceChainCustomizerConfiguration matched:
+      - @ConditionalOnEnabledResourceChain found class org.webjars.WebJarVersionLocator (OnEnabledResourceChainCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#defaultViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.InternalResourceViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#requestContextFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.context.request.RequestContextListener,org.springframework.web.filter.RequestContextFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#viewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.ViewResolver; SearchStrategy: all) found beans 'defaultViewResolver', 'beanNameViewResolver', 'mvcViewResolver'; @ConditionalOnMissingBean (names: viewResolver types: org.springframework.web.servlet.view.ContentNegotiatingViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration.JdkDynamicAutoProxyConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=false) did not find property 'spring.aop.proxy-target-class' (OnPropertyCondition)
+
+   AopAutoConfiguration.ClassProxyingConfiguration:
+      Did not match:
+         - @ConditionalOnMissingClass found unwanted class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   ChatClientAutoConfiguration.TracerNotPresentObservationConfiguration#chatClientCompletionObservationHandler:
+      Did not match:
+         - @ConditionalOnProperty (spring.ai.chat.client.observations.log-completion=true) did not find property 'log-completion' (OnPropertyCondition)
+
+   ChatClientAutoConfiguration.TracerNotPresentObservationConfiguration#chatClientPromptContentObservationHandler:
+      Did not match:
+         - @ConditionalOnProperty (spring.ai.chat.client.observations.log-prompt=true) did not find property 'log-prompt' (OnPropertyCondition)
+
+   ChatClientAutoConfiguration.TracerPresentObservationConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.micrometer.tracing.Tracer' (OnClassCondition)
+
+   ChatObservationAutoConfiguration#chatModelMeterObservationHandler:
+      Did not match:
+         - @ConditionalOnBean (types: io.micrometer.core.instrument.MeterRegistry; SearchStrategy: all) did not find any beans of type io.micrometer.core.instrument.MeterRegistry (OnBeanCondition)
+
+   ChatObservationAutoConfiguration.TracerNotPresentObservationConfiguration#chatModelCompletionObservationHandler:
+      Did not match:
+         - @ConditionalOnProperty (spring.ai.chat.observations.log-completion=true) did not find property 'log-completion' (OnPropertyCondition)
+
+   ChatObservationAutoConfiguration.TracerNotPresentObservationConfiguration#chatModelPromptContentObservationHandler:
+      Did not match:
+         - @ConditionalOnProperty (spring.ai.chat.observations.log-prompt=true) did not find property 'log-prompt' (OnPropertyCondition)
+
+   ChatObservationAutoConfiguration.TracerPresentObservationConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.micrometer.tracing.Tracer' (OnClassCondition)
+
+   CodecsAutoConfiguration.Jackson2JsonCodecConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on CodecsAutoConfiguration.NoJacksonOrJackson2Preferred.Jackson2Preferred @ConditionalOnProperty (spring.http.codecs.preferred-json-mapper=jackson2) did not find property 'spring.http.codecs.preferred-json-mapper'; NestedCondition on CodecsAutoConfiguration.NoJacksonOrJackson2Preferred.NoJackson @ConditionalOnMissingClass found unwanted class 'tools.jackson.databind.json.JsonMapper' (CodecsAutoConfiguration.NoJacksonOrJackson2Preferred)
+      Matched:
+         - @ConditionalOnClass found required class 'com.fasterxml.jackson.databind.ObjectMapper' (OnClassCondition)
+
+   CodecsAutoConfiguration.KotlinxSerializationJsonCodecConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'kotlinx.serialization.json.Json' (OnClassCondition)
+
+   DataJpaRepositoriesAutoConfiguration#entityManagerFactoryBootstrapExecutorCustomizer:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on DataJpaRepositoriesAutoConfiguration.BootstrapExecutorCondition.LazyBootstrapMode @ConditionalOnProperty (spring.data.jpa.repositories.bootstrap-mode=lazy) did not find property 'spring.data.jpa.repositories.bootstrap-mode'; NestedCondition on DataJpaRepositoriesAutoConfiguration.BootstrapExecutorCondition.DeferredBootstrapMode @ConditionalOnProperty (spring.data.jpa.repositories.bootstrap-mode=deferred) did not find property 'spring.data.jpa.repositories.bootstrap-mode' (DataJpaRepositoriesAutoConfiguration.BootstrapExecutorCondition)
+
+   DataRedisAutoConfiguration#redisTemplate:
+      Did not match:
+         - @ConditionalOnMissingBean (names: redisTemplate; SearchStrategy: all) found beans named redisTemplate (OnBeanCondition)
+
+   DataRedisAutoConfiguration#stringRedisTemplate:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.data.redis.core.StringRedisTemplate; SearchStrategy: all) found beans of type 'org.springframework.data.redis.core.StringRedisTemplate' stringRedisTemplate (OnBeanCondition)
+
+   DataRedisHealthContributorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.health.autoconfigure.contributor.ConditionalOnEnabledHealthIndicator' (OnClassCondition)
+
+   DataRedisReactiveHealthContributorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.health.autoconfigure.contributor.ConditionalOnEnabledHealthIndicator' (OnClassCondition)
+
+   DataRepositoryMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: io.micrometer.core.instrument.MeterRegistry; SearchStrategy: all) did not find any beans of type io.micrometer.core.instrument.MeterRegistry (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.data.repository.Repository' (OnClassCondition)
+
+   DataSourceAutoConfiguration.EmbeddedDatabaseConfiguration:
+      Did not match:
+         - EmbeddedDataSource spring.datasource.url is set (DataSourceAutoConfiguration.EmbeddedDatabaseCondition)
+
+   DataSourceCheckpointRestoreConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.crac.Resource' (OnClassCondition)
+
+   DataSourceConfiguration.Dbcp2:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.commons.dbcp2.BasicDataSource' (OnClassCondition)
+
+   DataSourceConfiguration.Generic:
+      Did not match:
+         - @ConditionalOnProperty (spring.datasource.type) did not find property 'spring.datasource.type' (OnPropertyCondition)
+
+   DataSourceConfiguration.OracleUcp:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'oracle.ucp.jdbc.PoolDataSourceImpl', 'oracle.jdbc.OracleConnection' (OnClassCondition)
+
+   DataSourceConfiguration.Tomcat:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSource' (OnClassCondition)
+
+   DataSourceHealthContributorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.health.autoconfigure.contributor.ConditionalOnEnabledHealthIndicator' (OnClassCondition)
+
+   DataSourceJmxConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.jmx.enabled=true) did not find property 'spring.jmx.enabled' (OnPropertyCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.CommonsDbcp2PoolDataSourceMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.commons.dbcp2.BasicDataSource' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.OracleUcpPoolDataSourceMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'oracle.ucp.jdbc.PoolDataSource', 'oracle.jdbc.OracleConnection' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.TomcatDataSourcePoolMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSource' (OnClassCondition)
+
+   DataSourcePoolMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: javax.sql.DataSource,io.micrometer.core.instrument.MeterRegistry; SearchStrategy: all) did not find any beans of type io.micrometer.core.instrument.MeterRegistry (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'io.micrometer.core.instrument.MeterRegistry' (OnClassCondition)
+
+   DataSourcePoolMetricsAutoConfiguration.HikariDataSourceMetricsConfiguration:
+      Did not match:
+         - Ancestor org.springframework.boot.jdbc.autoconfigure.metrics.DataSourcePoolMetricsAutoConfiguration did not match (ConditionEvaluationReport.AncestorsMatchedCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration.JdbcTransactionManagerConfiguration#transactionManager:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) found beans of type 'org.springframework.transaction.TransactionManager' transactionManager (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletConfiguration#multipartResolver:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.web.multipart.MultipartResolver; SearchStrategy: all) did not find any beans of type org.springframework.web.multipart.MultipartResolver (OnBeanCondition)
+
+   EmbeddingObservationAutoConfiguration#embeddingModelMeterObservationHandler:
+      Did not match:
+         - @ConditionalOnBean (types: io.micrometer.core.instrument.MeterRegistry; SearchStrategy: all) did not find any beans of type io.micrometer.core.instrument.MeterRegistry (OnBeanCondition)
+
+   GsonHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.google.gson.Gson' (OnClassCondition)
+
+   HibernateMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.hibernate.stat.HibernateMetrics' (OnClassCondition)
+
+   HttpClientMetricsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.micrometer.metrics.autoconfigure.MetricsProperties' (OnClassCondition)
+
+   HttpServiceClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.web.service.registry.HttpServiceProxyRegistry; SearchStrategy: all) did not find any beans of type org.springframework.web.service.registry.HttpServiceProxyRegistry (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.web.client.support.RestClientAdapter' (OnClassCondition)
+
+   ImageObservationAutoConfiguration.TracerNotPresentObservationConfiguration#imageModelPromptContentObservationHandler:
+      Did not match:
+         - @ConditionalOnProperty (spring.ai.image.observations.log-prompt=true) did not find property 'log-prompt' (OnPropertyCondition)
+
+   ImageObservationAutoConfiguration.TracerPresentObservationConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.micrometer.tracing.Tracer' (OnClassCondition)
+
+   Jackson2HttpMessageConvertersConfiguration.MappingJackson2HttpMessageConverterConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition.JacksonUnavailable @ConditionalOnMissingBean (types: org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConvertersCustomizer; SearchStrategy: all) found beans of type 'org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConvertersCustomizer' jacksonJsonHttpMessageConvertersCustomizer; NestedCondition on Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition.Jackson2Preferred @ConditionalOnProperty (spring.http.converters.preferred-json-mapper=jackson2) did not find property 'spring.http.converters.preferred-json-mapper' (Jackson2HttpMessageConvertersConfiguration.PreferJackson2OrJacksonUnavailableCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'com.fasterxml.jackson.databind.ObjectMapper' (OnClassCondition)
+
+   Jackson2HttpMessageConvertersConfiguration.MappingJackson2XmlHttpMessageConverterConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration.CborConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.cbor.CBORMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration.XmlConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration.JacksonXmlHttpMessageConverterConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'tools.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JedisConnectionConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'org.apache.commons.pool2.impl.GenericObjectPool', 'redis.clients.jedis.Jedis' (OnClassCondition)
+
+   JmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.jmx.enabled=true) did not find property 'spring.jmx.enabled' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.jmx.export.MBeanExporter' (OnClassCondition)
+
+   JndiDataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.datasource.jndi-name) did not find property 'spring.datasource.jndi-name' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+
+   JndiJtaConfiguration:
+      Did not match:
+         - @ConditionalOnJndi JNDI environment is not available (OnJndiCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.transaction.jta.JtaTransactionManager' (OnClassCondition)
+
+   JsonbHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.json.bind.Jsonb' (OnClassCondition)
+
+   KotlinSerializationHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'kotlinx.serialization.Serializable', 'kotlinx.serialization.json.Json' (OnClassCondition)
+
+   LettuceConnectionConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.lettuce.core.RedisClient' (OnClassCondition)
+
+   LettuceObservationAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.lettuce.core.RedisClient' (OnClassCondition)
+
+   MessageSourceAutoConfiguration:
+      Did not match:
+         - ResourceBundle did not find bundle with basename messages (MessageSourceAutoConfiguration.ResourceBundleCondition)
+
+   MultipleOpenApiSupportConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on MultipleOpenApiSupportCondition.OnActuatorDifferentPort @ConditionalOnProperty (springdoc.show-actuator) did not find property 'springdoc.show-actuator'; NestedCondition on MultipleOpenApiSupportCondition.OnMultipleOpenApiSupportCondition AnyNestedCondition 0 matched 3 did not; NestedCondition on MultipleOpenApiGroupsCondition.OnListGroupedOpenApiBean @ConditionalOnBean (types: org.springdoc.core.models.GroupedOpenApi; SearchStrategy: all) did not find any beans of type org.springdoc.core.models.GroupedOpenApi; NestedCondition on MultipleOpenApiGroupsCondition.OnGroupConfigProperty @ConditionalOnProperty (springdoc.group-configs[0].group) did not find property 'springdoc.group-configs[0].group'; NestedCondition on MultipleOpenApiGroupsCondition.OnGroupedOpenApiBean @ConditionalOnBean (types: org.springdoc.core.models.GroupedOpenApi; SearchStrategy: all) did not find any beans of type org.springdoc.core.models.GroupedOpenApi (MultipleOpenApiSupportCondition)
+      Matched:
+         - found 'session' scope (OnWebApplicationCondition)
+         - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+
+   MultipleOpenApiSupportConfiguration.SpringDocWebMvcActuatorDifferentConfiguration:
+      Did not match:
+         - Ancestor org.springdoc.webmvc.core.configuration.MultipleOpenApiSupportConfiguration did not match (ConditionEvaluationReport.AncestorsMatchedCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.boot.webmvc.actuate.endpoint.web.WebMvcEndpointHandlerMapping' (OnClassCondition)
+
+   ProjectInfoAutoConfiguration#buildProperties:
+      Did not match:
+         - @ConditionalOnResource did not find resource '${spring.info.build.location:classpath:META-INF/build-info.properties}' (OnResourceCondition)
+
+   ProjectInfoAutoConfiguration#gitProperties:
+      Did not match:
+         - GitResource did not find git info at classpath:git.properties (ProjectInfoAutoConfiguration.GitResourceAvailableCondition)
+
+   ReactiveHttpClientAutoConfiguration.ReactorNetty:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.reactor.netty.autoconfigure.ReactorNettyConfigurations' (OnClassCondition)
+
+   ReactiveHttpServiceClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.web.service.registry.HttpServiceProxyRegistry; SearchStrategy: all) did not find any beans of type org.springframework.web.service.registry.HttpServiceProxyRegistry (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.web.reactive.function.client.support.WebClientAdapter' (OnClassCondition)
+
+   RedissonAutoConfigurationV2:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration' (OnClassCondition)
+
+   RestClientAutoConfiguration.HttpMessageConvertersConfiguration#httpMessageConvertersRestClientCustomizer:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.boot.http.converter.autoconfigure.ClientHttpMessageConvertersCustomizer; SearchStrategy: all) did not find any beans of type org.springframework.boot.http.converter.autoconfigure.ClientHttpMessageConvertersCustomizer (OnBeanCondition)
+
+   RestClientObservationAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.micrometer.observation.autoconfigure.ObservationProperties' (OnClassCondition)
+
+   RestTemplateObservationAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.micrometer.observation.autoconfigure.ObservationProperties' (OnClassCondition)
+
+   ServletHttpExchangesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean did not find required type 'org.springframework.boot.actuate.web.exchanges.HttpExchangeRepository' (OnBeanCondition)
+
+   ServletManagementContextAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.web.WebEndpointProperties' (OnClassCondition)
+
+   ServletMappingsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.condition.ConditionalOnAvailableEndpoint' (OnClassCondition)
+
+   ServletWebServerConfiguration#forwardedHeaderFilter:
+      Did not match:
+         - @ConditionalOnProperty (server.forward-headers-strategy=framework) did not find property 'server.forward-headers-strategy' (OnPropertyCondition)
+
+   SpringApplicationAdminJmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.application.admin.enabled=true) did not find property 'spring.application.admin.enabled' (OnPropertyCondition)
+
+   SpringDocConfiguration#oas31ModelConverter:
+      Did not match:
+         - @ConditionalOnProperty (springdoc.explicit-object-schema=true) did not find property 'springdoc.explicit-object-schema' (OnPropertyCondition)
+
+   SpringDocConfiguration#propertiesResolverForSchema:
+      Did not match:
+         - @ConditionalOnProperty (springdoc.api-docs.resolve-schema-properties) did not find property 'springdoc.api-docs.resolve-schema-properties' (OnPropertyCondition)
+
+   SpringDocConfiguration#propertyCustomizingConverter:
+      Did not match:
+         - @ConditionalOnBean (types: org.springdoc.core.customizers.PropertyCustomizer; SearchStrategy: all) did not find any beans of type org.springdoc.core.customizers.PropertyCustomizer (OnBeanCondition)
+
+   SpringDocConfiguration#springdocBeanFactoryPostProcessor:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on CacheOrGroupedOpenApiCondition.OnCacheDisabled found non-matching nested conditions @ConditionalOnProperty (springdoc.cache.disabled) did not find property 'springdoc.cache.disabled'; NestedCondition on CacheOrGroupedOpenApiCondition.OnMultipleOpenApiSupportCondition AnyNestedCondition 0 matched 2 did not; NestedCondition on MultipleOpenApiSupportCondition.OnActuatorDifferentPort @ConditionalOnProperty (springdoc.show-actuator) did not find property 'springdoc.show-actuator'; NestedCondition on MultipleOpenApiSupportCondition.OnMultipleOpenApiSupportCondition AnyNestedCondition 0 matched 3 did not; NestedCondition on MultipleOpenApiGroupsCondition.OnListGroupedOpenApiBean @ConditionalOnBean (types: org.springdoc.core.models.GroupedOpenApi; SearchStrategy: all) did not find any beans of type org.springdoc.core.models.GroupedOpenApi; NestedCondition on MultipleOpenApiGroupsCondition.OnGroupConfigProperty @ConditionalOnProperty (springdoc.group-configs[0].group) did not find property 'springdoc.group-configs[0].group'; NestedCondition on MultipleOpenApiGroupsCondition.OnGroupedOpenApiBean @ConditionalOnBean (types: org.springdoc.core.models.GroupedOpenApi; SearchStrategy: all) did not find any beans of type org.springdoc.core.models.GroupedOpenApi (CacheOrGroupedOpenApiCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.boot.context.properties.bind.BindResult' (OnClassCondition)
+
+   SpringDocConfiguration#springdocBeanFactoryPostProcessor2:
+      Did not match:
+         - @ConditionalOnMissingClass found unwanted class 'org.springframework.boot.context.properties.bind.BindResult' (OnClassCondition)
+
+   SpringDocConfiguration.SpringDocActuatorConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.web.WebEndpointProperties' (OnClassCondition)
+
+   SpringDocConfiguration.SpringDocRepositoryRestConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.rest.core.config.RepositoryRestConfiguration' (OnClassCondition)
+
+   SpringDocDataRestConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.rest.core.config.RepositoryRestConfiguration' (OnClassCondition)
+
+   SpringDocFunctionCatalogConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.cloud.function.web.function.FunctionEndpointInitializer' (OnClassCondition)
+
+   SpringDocGroovyConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'groovy.lang.MetaClass' (OnClassCondition)
+
+   SpringDocHateoasConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.hateoas.server.LinkRelationProvider' (OnClassCondition)
+
+   SpringDocJacksonKotlinModuleConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.fasterxml.jackson.module.kotlin.KotlinModule' (OnClassCondition)
+
+   SpringDocJavadocConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.github.therapi.runtimejavadoc.CommentFormatter' (OnClassCondition)
+
+   SpringDocKotlinConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'kotlin.coroutines.Continuation' (OnClassCondition)
+
+   SpringDocKotlinxConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'kotlinx.coroutines.flow.Flow' (OnClassCondition)
+
+   SpringDocSecurityConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.web.SecurityFilterChain' (OnClassCondition)
+
+   SpringDocSortConfiguration#dataRestDelegatingMethodParameterCustomizer:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.DataRestDelegatingMethodParameterCustomizer; SearchStrategy: all) found beans of type 'org.springdoc.core.customizers.DataRestDelegatingMethodParameterCustomizer' dataRestDelegatingMethodParameterCustomizer (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration.SpringDocWebMvcActuatorConfiguration#actuatorProvider:
+      Did not match:
+         - @ConditionalOnExpression (#{${springdoc.show-actuator:false} or ${springdoc.use-management-port:false}}) resulted in false (OnExpressionCondition)
+
+   SpringDocWebMvcConfiguration.SpringDocWebMvcActuatorConfiguration#openApiActuatorResource:
+      Did not match:
+         - @ConditionalOnExpression (#{${springdoc.use-management-port:false} and ${springdoc.enable-default-api-docs:true}}) resulted in false (OnExpressionCondition)
+
+   SpringDocWebServerConfiguration.DeployedWebServerConfiguration:
+      Did not match:
+         - @ConditionalOnMissingClass found unwanted classes 'org.springframework.boot.web.server.context.WebServerInitializedEvent', 'org.springframework.boot.web.server.autoconfigure.ServerProperties' (OnClassCondition)
+
+   SwaggerConfig#springWebProvider:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springdoc.core.providers.SpringWebProvider; SearchStrategy: all) found beans of type 'org.springdoc.core.providers.SpringWebProvider' springWebProvider (OnBeanCondition)
+
+   SwaggerConfig#swaggerUiHome:
+      Did not match:
+         - @ConditionalOnProperty (springdoc.swagger-ui.use-root-path=true) did not find property 'springdoc.swagger-ui.use-root-path' (OnPropertyCondition)
+
+   SwaggerConfig.SwaggerActuatorWelcomeConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (springdoc.use-management-port) did not find property 'springdoc.use-management-port' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.boot.webmvc.actuate.endpoint.web.WebMvcEndpointHandlerMapping' (OnClassCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerWrapperConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans of type org.springframework.scheduling.annotation.AsyncConfigurer (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilder:
+      Did not match:
+         - @ConditionalOnThreading did not find PLATFORM (OnThreadingCondition)
+      Matched:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutor:
+      Did not match:
+         - @ConditionalOnThreading did not find PLATFORM (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilder:
+      Did not match:
+         - @ConditionalOnThreading did not find PLATFORM (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration#taskScheduler:
+      Did not match:
+         - @ConditionalOnThreading did not find PLATFORM (OnThreadingCondition)
+
+   TomcatMetricsAutoConfiguration#tomcatMetricsBinder:
+      Did not match:
+         - @ConditionalOnBean (types: io.micrometer.core.instrument.MeterRegistry; SearchStrategy: all) did not find any beans of type io.micrometer.core.instrument.MeterRegistry (OnBeanCondition)
+
+   TomcatReactiveManagementContextAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextFactory' (OnClassCondition)
+
+   TomcatReactiveWebServerAutoConfiguration:
+      Did not match:
+         - not a reactive web application (OnWebApplicationCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'org.springframework.http.ReactiveHttpInputMessage', 'org.apache.catalina.startup.Tomcat', 'org.springframework.boot.tomcat.reactive.TomcatReactiveWebServerFactory' (OnClassCondition)
+
+   TomcatServletManagementContextAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextFactory' (OnClassCondition)
+
+   TomcatServletWebServerAutoConfiguration#tomcatForwardedHeaderFilterCustomizer:
+      Did not match:
+         - @ConditionalOnProperty (server.forward-headers-strategy=framework) did not find property 'server.forward-headers-strategy' (OnPropertyCondition)
+
+   ToolCallingAutoConfiguration#toolCallingContentObservationFilter:
+      Did not match:
+         - @ConditionalOnProperty (spring.ai.tools.observations.include-content=true) did not find property 'include-content' (OnPropertyCondition)
+
+   TransactionAutoConfiguration#transactionalOperator:
+      Did not match:
+         - @ConditionalOnSingleCandidate (types: org.springframework.transaction.ReactiveTransactionManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration.AspectJTransactionManagementConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.transaction.aspectj.AbstractTransactionAspect; SearchStrategy: all) did not find any beans of type org.springframework.transaction.aspectj.AbstractTransactionAspect (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration.JdkDynamicAutoProxyConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=false) did not find property 'spring.aop.proxy-target-class' (OnPropertyCondition)
+
+   VectorStoreObservationAutoConfiguration.TracerNotPresentObservationConfiguration#vectorStoreQueryResponseObservationHandler:
+      Did not match:
+         - @ConditionalOnProperty (spring.ai.vectorstore.observations.log-query-response=true) did not find property 'log-query-response' (OnPropertyCondition)
+
+   VectorStoreObservationAutoConfiguration.TracerPresentObservationConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.micrometer.tracing.Tracer' (OnClassCondition)
+
+   WebClientObservationAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.micrometer.observation.autoconfigure.ObservationProperties' (OnClassCondition)
+
+   WebMvcAutoConfiguration#hiddenHttpMethodFilter:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.mvc.hiddenmethod.filter.enabled=true) did not find property 'spring.mvc.hiddenmethod.filter.enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ProblemDetailsErrorHandlingConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.mvc.problemdetails.enabled=true) did not find property 'spring.mvc.problemdetails.enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#beanNameViewResolver:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) found beans of type 'org.springframework.web.servlet.view.BeanNameViewResolver' beanNameViewResolver (OnBeanCondition)
+
+   WebMvcHealthEndpointExtensionAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.health.actuate.endpoint.HealthEndpoint' (OnClassCondition)
+
+   WebMvcMappingsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.condition.ConditionalOnAvailableEndpoint' (OnClassCondition)
+
+   WebMvcObservationAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: io.micrometer.observation.ObservationRegistry; SearchStrategy: all) did not find any beans of type io.micrometer.observation.ObservationRegistry (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'org.springframework.web.servlet.DispatcherServlet', 'io.micrometer.observation.Observation' (OnClassCondition)
+         - found 'session' scope (OnWebApplicationCondition)
+
+   WebMvcObservationAutoConfiguration.MeterFilterConfiguration:
+      Did not match:
+         - Ancestor org.springframework.boot.webmvc.autoconfigure.WebMvcObservationAutoConfiguration did not match (ConditionEvaluationReport.AncestorsMatchedCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'io.micrometer.core.instrument.MeterRegistry' (OnClassCondition)
+
+   XADataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.boot.jdbc.XADataSourceWrapper; SearchStrategy: all) did not find any beans of type org.springframework.boot.jdbc.XADataSourceWrapper (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'jakarta.transaction.TransactionManager', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    org.springframework.boot.http.client.autoconfigure.HttpClientAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration
+
+    org.springdoc.core.configuration.SpringDocWebServerConfiguration.EmbeddedWebServerConfiguration
+
+    org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration
+
+    org.springdoc.core.configuration.SpringDocSpecPropertiesConfiguration
+
+    org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration
+
+    org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration
+
+    org.springdoc.core.configuration.SpringDocWebServerConfiguration.DeployedWebServerConfiguration
+
+
+
+2026-04-30T20:32:02.078+08:00  INFO 15364 --- [docmind] [           main] docmind.App                              : Started App in 12.55 seconds (process running for 12.847)
+2026-04-30T20:32:02.078+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state LivenessState changed to CORRECT
+2026-04-30T20:32:02.195+08:00  INFO 15364 --- [docmind] [           main] d.i.file.FileStorageService              : 存储桶已存在: docmind
+2026-04-30T20:32:02.195+08:00  WARN 15364 --- [docmind] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-04-30T20:32:02.195+08:00  WARN 15364 --- [docmind] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-04-30T20:32:02.195+08:00 DEBUG 15364 --- [docmind] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+2026-04-30T20:32:16.019+08:00  INFO 15364 --- [docmind] [omcat-handler-0] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-30T20:32:16.020+08:00  INFO 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-30T20:32:16.020+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-04-30T20:32:16.021+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-04-30T20:32:16.022+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@45aa18f4
+2026-04-30T20:32:16.022+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@d8c50f6
+2026-04-30T20:32:16.023+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-04-30T20:32:16.023+08:00  INFO 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-04-30T20:32:16.028+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : POST "/api/knowledgebase/query", parameters={}
+2026-04-30T20:32:16.032+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to docmind.modules.knowledgebase.KnowledgeBaseController#queryKnowledgeBase(QueryRequest)
+2026-04-30T20:32:16.068+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=utf-8" to [QueryRequest[knowledgeBaseIds=[1], question=请总结 cike 知识抽取文档中 JMERE 方向的代表性论文和核心方法。]]
+2026-04-30T20:32:16.108+08:00  INFO 15364 --- [docmind] [omcat-handler-0] d.m.k.service.KnowledgeBaseQueryService  : Knowledge-base question received: kbIds=[1], question=请总结 cike 知识抽取文档中 JMERE 方向的代表性论文和核心方法。
+2026-04-30T20:32:16.157+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] org.hibernate.SQL                        : 
+    select
+        kbe1_0.id,
+        kbe1_0.access_count,
+        kbe1_0.category,
+        kbe1_0.chunk_count,
+        kbe1_0.content_type,
+        kbe1_0.file_hash,
+        kbe1_0.file_size,
+        kbe1_0.last_accessed_at,
+        kbe1_0.name,
+        kbe1_0.original_filename,
+        kbe1_0.question_count,
+        kbe1_0.storage_key,
+        kbe1_0.storage_url,
+        kbe1_0.uploaded_at,
+        kbe1_0.vector_error,
+        kbe1_0.vector_status 
+    from
+        knowledge_bases kbe1_0 
+    where
+        kbe1_0.id in (?)
+2026-04-30T20:32:16.189+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] org.hibernate.SQL                        : 
+    update
+        knowledge_bases kbe1_0 
+    set
+        question_count=(kbe1_0.question_count+1) 
+    where
+        kbe1_0.id in (?)
+2026-04-30T20:32:16.311+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.client.DefaultRestClient         : Writing [ChatCompletionRequest[messages=[ChatCompletionMessage[rawContent=你是一个检索查询改写助手。你的任务是把用户原始问题改写成更适合知识库检索的单句查询。
+
+要求：
+1. 保留用户核心意图，不引入原问题没有的事实
+2. 对过短、过泛的问题补充必要语义，使其更可检索
+3. 输出必须是单行纯文本，不要 Markdown，不要解释
+4. 如果原问题已经足够具体，原样输出
+5. 如果存在对话历史，结合上下文理解用户的追问意图
+
+用户原始问题：
+请总结 cike 知识抽取文档中 JMERE 方向的代表性论文和核心方法。
+, role=USER, name=null, toolCallId=null, toolCalls=null, refusal=null, audioOutput=null, annotations=null, reasoningContent=null]], model=qwen-plus, store=null, metadata=null, frequencyPenalty=null, logitBias=null, logprobs=null, topLogprobs=null, maxTokens=null, maxCompletionTokens=null, n=null, outputModalities=null, audioParameters=null, presencePenalty=null, responseFormat=null, seed=null, serviceTier=null, stop=null, stream=false, streamOptions=null, temperature=0.2, topP=null, tools=null, toolChoice=null, parallelToolCalls=null, user=null, reasoningEffort=null, webSearchOptions=null, verbosity=null, promptCacheKey=null, safetyIdentifier=null, extraBody={}]] as "application/json" with org.springframework.http.converter.json.JacksonJsonHttpMessageConverter
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in an unnamed module (file:/C:/Users/Zpl/.m2/repository/io/netty/netty-common/4.2.9.Final/netty-common-4.2.9.Final.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-04-30T20:32:17.576+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.client.DefaultRestClient         : Reading to [org.springframework.ai.openai.api.OpenAiApi$ChatCompletion]
+2026-04-30T20:32:17.591+08:00  INFO 15364 --- [docmind] [omcat-handler-0] d.m.k.service.KnowledgeBaseQueryService  : Query rewrite: origin='请总结 cike 知识抽取文档中 JMERE 方向的代表性论文和核心方法。', rewritten='cike知识抽取文档中JMERE方向的代表性论文及其核心方法', historySize=0
+2026-04-30T20:32:17.592+08:00  INFO 15364 --- [docmind] [omcat-handler-0] d.m.k.s.KnowledgeBaseVectorService       : 向量相似度搜索: query=cike知识抽取文档中JMERE方向的代表性论文及其核心方法, kbIds=[1], topK=16, minScore=0.28
+2026-04-30T20:32:17.604+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.client.DefaultRestClient         : Writing [EmbeddingRequest[input=[cike知识抽取文档中JMERE方向的代表性论文及其核心方法], model=text-embedding-v3, encodingFormat=null, dimensions=null, user=null]] as "application/json" with org.springframework.http.converter.json.JacksonJsonHttpMessageConverter
+2026-04-30T20:32:17.905+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.client.DefaultRestClient         : Reading to [org.springframework.ai.openai.api.OpenAiApi$EmbeddingList<org.springframework.ai.openai.api.OpenAiApi$Embedding>]
+2026-04-30T20:32:17.931+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2026-04-30T20:32:17.932+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT *, embedding <=> ? AS distance FROM public.vector_store WHERE embedding <=> ? < ?  AND metadata::jsonb @@ '($.kb_id == "1")'::jsonpath  ORDER BY distance LIMIT ? ]
+2026-04-30T20:32:17.943+08:00  INFO 15364 --- [docmind] [omcat-handler-0] d.m.k.s.KnowledgeBaseVectorService       : 搜索完成: 找到 6 个相关文档
+2026-04-30T20:32:17.944+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2026-04-30T20:32:17.944+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT id::text AS id,
+       content,
+       metadata::text AS metadata,
+       (
+         ts_rank_cd(
+           to_tsvector('simple', coalesce(content, '')),
+           websearch_to_tsquery('simple', ?)
+         )
+         + CASE WHEN content ILIKE ? THEN 1.0 ELSE 0.0 END
+       ) AS text_score
+FROM vector_store
+WHERE (metadata->>'kb_id' IN (?)
+OR (
+  metadata->>'kb_id_long' IS NOT NULL
+  AND (metadata->>'kb_id_long')::bigint IN (?)
+)
+)
+  AND (
+    to_tsvector('simple', coalesce(content, '')) @@ websearch_to_tsquery('simple', ?)
+    OR content ILIKE ?
+  )
+ORDER BY text_score DESC, id ASC
+LIMIT ?
+]
+2026-04-30T20:32:17.949+08:00  WARN 15364 --- [docmind] [omcat-handler-0] .r.KnowledgeBaseFullTextSearchRepository : Full-text retrieval failed, returning no text hits: query=cike知识抽取文档中JMERE方向的代表性论文及其核心方法, error=PreparedStatementCallback; SQL [SELECT id::text AS id,
+       content,
+       metadata::text AS metadata,
+       (
+         ts_rank_cd(
+           to_tsvector('simple', coalesce(content, '')),
+           websearch_to_tsquery('simple', ?)
+         )
+         + CASE WHEN content ILIKE ? THEN 1.0 ELSE 0.0 END
+       ) AS text_score
+FROM vector_store
+WHERE (metadata->>'kb_id' IN (?)
+OR (
+  metadata->>'kb_id_long' IS NOT NULL
+  AND (metadata->>'kb_id_long')::bigint IN (?)
+)
+)
+  AND (
+    to_tsvector('simple', coalesce(content, '')) @@ websearch_to_tsquery('simple', ?)
+    OR content ILIKE ?
+  )
+ORDER BY text_score DESC, id ASC
+LIMIT ?
+]; 未设定参数值 7 的内容。
+2026-04-30T20:32:17.953+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.client.DefaultRestClient         : Writing [RerankRequest[model=BAAI/bge-reranker-v2-m3, query=cike知识抽取文档中JMERE方向的代表性论文及其核心方法, documents=[- 内容总结：该文从外部知识增强角度改进 `JMERE`，目标是在图文输入之外引入额外知识来辅助实体类型判断和关系识别。其核心贡献是把知识增强机制与多模态联合抽取网络结合起来，以缓解纯数据驱动模型在复杂语义关系上的不足。
+- 链接：
+  - ScienceDirect: <https://www.sciencedirect.com/science/article/pii/S0306457324003923>
+
+### 1.4 程序性知识抽取 / 程序文档信息抽取
+
+#### 10) Constructing Procedural Graphs with Multiple Dependency Relations: A New Dataset and Baseline
+
+- 作者：Haopeng Ren, Yushi Zeng, **Yi Cai**, Bihan Zhou, Zetao Lian
+- 年份：2023
+- 发表：Findings of ACL 2023
+- 研究方向：程序性知识抽取 / 程序图构建
+- 内容总结：该文研究如何从程序性文档中抽取步骤、实体及其依赖关系，并自动构建带有多种依赖边的程序图。工作不仅提出了新数据集，也给出了基线模型，因此既推动了程序性知识抽取任务定义，也为后续方法研究提供了可复现基准。
+- 链接：
+  - ACL Anthology: <https://aclanthology.org/2023.findings-acl.536/>
+
+#### 11) Grounded Multimodal Procedural Entity Recognition for Procedural Documents: A New Dataset and Baseline
+
+- 作者：Haopeng Ren, Yushi Zeng, **Yi Cai**, Zhenqi Ye, Li Yuan, Pinli Zhu
+- 年份：2024
+- 发表：LREC-COLING 2024
+- 研究方向：多模态程序实体识别（GMPER）
+- 内容总结：该文聚焦程序文档中的多模态实体识别与视觉 grounding，不仅要识别文本中的程序实体，还要将其与对应图像区域进行对齐。论文提出了新任务、新数据集和基线系统，为程序文档的多模态信息抽取提供了新的研究基准。
+- 链接：
+  - ACL Anthology: <https://aclanthology.org/2024.lrec-main.702/>
+
+## 2. 知识图谱构建与应用系统
+
+#### 12) Standard-Oriented Standard Knowledge Graph Construction and Applications System
+
+- 作者：Haopeng Ren, **Yi Cai**, Mingying Zhang, Wenjian Hao, Xin Wu
+- 年份：2021
+- 发表：APWeb-WAIM 2021
+- 研究方向：知识图谱构建 / 应用系统, # cike 知识抽取相关论文调研
+
+## 1. 信息抽取核心论文
+
+### 1.1 实体识别
+
+#### 1) Unsupervised Cross-Domain Named Entity Recognition Using Entity-Aware Adversarial Training
+
+- 作者：Qi Peng, Changmeng Zheng, **Yi Cai**, Tao Wang, Haoran Xie, Qing Li
+- 年份：2021
+- 发表：Neural Networks
+- 研究方向：命名实体识别（Named Entity Recognition, NER）
+- 内容总结：该文研究跨领域无监督 NER，目标是在目标领域缺少标注数据时，将源领域学到的实体识别能力迁移到目标领域。方法重点在于通过实体感知的对抗训练缩小域间分布差异，从而提升跨领域实体识别的泛化能力。
+- 链接：
+  - ScienceDirect: <https://www.sciencedirect.com/science/article/pii/S0893608020304524>
+  - KCL Pure: <https://kclpure.kcl.ac.uk/portal/en/publications/unsupervised-cross-domain-named-entity-recognition-using-entity-a/>
+
+#### 2) Candidate Region Aware Nested Named Entity Recognition
+
+- 作者：Deng Jiang, Haopeng Ren, **Yi Cai**, Jingyun Xu, Yanxia Liu, Ho-Fung Leung
+- 年份：2021
+- 发表：Neural Networks
+- 研究方向：嵌套命名实体识别（Nested NER）
+- 内容总结：该文面向嵌套实体识别问题，即一个实体内部可能包含其他实体。文章通过候选区域感知机制更精细地建模实体边界与重叠结构，以提高复杂实体结构下的识别准确率，适用于医学、生物等嵌套实体频繁出现的场景。
+- 链接：
+  - PubMed: <https://pubmed.ncbi.nlm.nih.gov/34102545/>
+
+### 1.2 关系/事实抽取
+
+#### 3) Multimodal Relation Extraction with Efficient Graph Alignment
+
+- 作者：Changmeng Zheng, Junhao Feng, Ze Fu, **Yi Cai**, Qing Li, Tao Wang
+- 年份：2021
+- 发表：ACM Multimedia 2021
+- 研究方向：关系抽取（Multimodal Relation Extraction, MRE）
+- 内容总结：该文聚焦图文场景下的关系抽取，核心目标是在文本实体及其图像线索之间建立更有效的对齐关系。方法上通过图结构对文本和视觉信息进行联合建模，提升多模态关系识别效果，本质上是在传统关系抽取任务中引入视觉证据辅助关系判断。
+- 链接：
+  - KCL Pure: <https://kclpure.kcl.ac., - 内容总结：该文从“翻译”的视角重新建模多模态实体和关系抽取任务，尝试把图文输入映射为结构化抽取结果，而不再完全依赖传统分类式框架。其重点在于重新设计任务表达方式和建模视角，以提升多模态实体抽取和关系抽取的统一效果。
+- 链接：
+  - ACL Anthology: <https://aclanthology.org/2023.acl-long.376/>
+  - ACL 会议页: <https://virtual2023.aclweb.org/paper_P2621.html>
+
+#### 7) Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cross-modal Prompt Model
+
+- 作者：Li Yuan, **Yi Cai**, Junsheng Huang
+- 年份：2024
+- 发表：ACM Multimedia 2024
+- 研究方向：少样本联合多模态实体-关系抽取（Few-shot JMERE）
+- 内容总结：该文针对少样本条件下的 `JMERE` 问题，重点解决标注样本不足导致的多模态联合抽取性能下降。方法结合知识增强与跨模态 prompt 设计，在有限样本条件下更好地激发模型对实体和关系的联合识别能力。
+- 链接：
+  - OpenReview: <https://openreview.net/forum?id=A1Av2mdz70>
+  - dblp(arXiv): <https://dblp.org/rec/journals/corr/abs-2410-14225>
+
+#### 8) A Fine-grained Network for Joint Multimodal Entity-Relation Extraction
+
+- 作者：Li Yuan, Yi Cai, Jingyu Xu, Qing Li, Tao Wang
+- 年份：2024 online / 2025 卷期页
+- 发表：IEEE TKDE
+- 研究方向：联合多模态实体-关系抽取（JMERE）
+- 内容总结：该文继续围绕 `JMERE` 展开，重点在于更细粒度地建模文本与图像之间的对应关系。通过细粒度对齐网络，方法能够更准确地利用局部跨模态线索辅助实体识别和关系判断，从而提升联合抽取性能。
+- 链接：
+  - KCL Pure: <https://kclpure.kcl.ac.uk/portal/en/publications/a-fine-grained-network-for-joint-multimodal-entity-relation-extra>
+  - dblp: <https://dblp.org/rec/journals/tkde/YuanCXLW25>
+
+#### 9) A Knowledge-Enhanced Network for Joint Multimodal Entity-Relation Extraction
+
+- 作者：Shubin Huang, **Yi Cai**, Li Yuan, Jiexin Wang
+- 年份：2025
+- 发表：Information Processing & Management
+- 研究方向：知识增强的联合多模态实体-关系抽取（Knowledge-enhanced JMERE）, - 内容总结：该文面向标准领域知识图谱的构建与应用系统，关注标准文档中知识的结构化组织、图谱构建流程以及相关应用场景设计。其重点更偏向知识图谱构建与落地应用，而非单一抽取模型本身。
+- 链接：
+  - dblp: <https://dblp.org/rec/conf/apweb/RenCZHW21>
+
+## 3. 统一信息抽取框架与邻近方向
+
+### 3.1 统一多模态信息抽取框架
+
+#### 13) Collaborative Multi-LoRA Experts with Achievement-based Multi-Tasks Loss for Unified Multimodal Information Extraction
+
+- 作者：Li Yuan, **Yi Cai**, Xudong Shen, Qing Li, Qingbao Huang, Zikun Deng, Tao Wang
+- 年份：2025
+- 发表：IJCAI 2025
+- 研究方向：统一多模态信息抽取（Unified MIE）
+- 内容总结：该文将多个多模态信息抽取子任务纳入统一框架，目标是提升模型在不同 MIE 任务之间的共享与泛化能力。方法上使用协同式 Multi-LoRA experts 和多任务损失设计，使同一模型可以兼顾多种抽取场景，而不是为每个任务单独建模。
+- 链接：
+  - IJCAI Proceedings: <https://www.ijcai.org/proceedings/2025/772>
+  - dblp: <https://dblp.org/rec/conf/ijcai/YuanCSLHD025>
+
+### 3.2 关系分类等邻近方向
+
+#### 14) A Two-phase Prototypical Network Model for Incremental Few-shot Relation Classification
+
+- 作者：Haopeng Ren, **Yi Cai**, Xiaofeng Chen, Guohua Wang, Qing Li
+- 年份：2020
+- 发表：COLING 2020
+- 研究方向：关系分类（Relation Classification）
+- 内容总结：该文研究增量式少样本关系分类，目标是在类别不断增加、每类样本很少的条件下维持关系判别能力。虽然它不是直接从文本中端到端抽取关系三元组，但由于关系分类是关系抽取流水线中的核心子任务，因此可作为知识抽取的邻近工作纳入。
+- 链接：
+  - ACL Anthology: <https://aclanthology.org/2020.coling-main.142/>
+  - PolyU IRA: <https://ira.lib.polyu.edu.hk/handle/10397/105488>
+
+#### 15) Task-Adaptive Feature Fusion for Generalized Few-Shot Relation Classification in an Open World Environment
+
+- 作者：Xiaofeng Chen, Guohua Wang, Haopeng Ren, **Yi Cai**, Ho-Fung Leung, Tao Wang
+- 年份：2022
+- 发表：IEEE/ACM TASLP, /portal/en/publications/multimodal-relation-extraction-with-efficient-graph-alignment>
+  - PolyU Scholars Hub: <https://research.polyu.edu.hk/en/publications/multimodal-relation-extraction-with-efficient-graph-alignment-2/>
+
+#### 4) Incorporating Bidirectional Interactive Information and Regional Features for Relational Facts Extraction
+
+- 作者：Bingshan Zhu, Yang Yu, Mingying Zhang, Haopeng Ren, Canguang Li, Wenjian Hao, Lixi Wang, **Yi Cai**
+- 年份：2021
+- 发表：AI Open
+- 研究方向：联合实体-关系抽取（Joint Entity-Relation Extraction）
+- 内容总结：该文解决联合实体与关系抽取问题，重点在于缓解传统流水线方法中“先识别实体再识别关系”带来的误差传播。方法通过双向交互信息与区域特征共同建模，在同一框架中同时抽取实体和关系，并增强对重叠关系事实的处理能力。
+- 链接：
+  - ScienceDirect: <https://www.sciencedirect.com/science/article/pii/S2666651021000255>
+  - dblp: <https://dblp.org/rec/journals/aiopen/ZhuYZRLHWC21>
+
+### 1.3 联合实体-关系抽取
+
+#### 5) Joint Multimodal Entity-Relation Extraction Based on Edge-Enhanced Graph Alignment Network and Word-Pair Relation Tagging
+
+- 作者：Li Yuan, **Yi Cai**, Jin Wang, Qing Li
+- 年份：2023
+- 发表：AAAI 2023
+- 研究方向：联合多模态实体-关系抽取（JMERE）
+- 内容总结：该文将多模态实体识别与多模态关系抽取统一为一个联合任务 `JMERE`，核心思想是在图文联合场景下同时抽取实体及实体间关系。方法通过增强边信息的图对齐网络以及词对关系标注机制，实现实体识别和关系抽取的协同优化，是该方向较有代表性的任务定义与建模工作。
+- 链接：
+  - PolyU Scholars Hub: <https://research.polyu.edu.hk/en/publications/joint-multimodal-entity-relation-extraction-based-on-edge-enhance>
+  - dblp: <https://dblp.org/rec/conf/aaai/Yuan0WL23>
+  - arXiv/dblp 记录: <https://dblp.org/rec/journals/corr/abs-2211-15028>
+
+#### 6) Rethinking Multimodal Entity and Relation Extraction from a Translation Point of View
+
+- 作者：Changmeng Zheng, Junhao Feng, **Yi Cai**, Xiaoyong Wei, Qing Li
+- 年份：2023
+- 发表：ACL 2023
+- 研究方向：多模态实体与关系抽取, - 研究方向：广义少样本关系分类（Generalized Few-shot Relation Classification）
+- 内容总结：该文关注开放世界场景下的广义少样本关系分类，重点在于让模型在已知与未知关系类别并存时仍能做出较稳健的判断。它延续了 few-shot relation classification 的研究思路，虽然不属于严格意义上的关系抽取，但在知识抽取体系中具有直接相关性。
+- 链接：
+  - dblp: <https://dblp.org/rec/journals/taslp/ChenWRCLW22>
+
+#### 16) Granularity-Aware Area Prototypical Network With Bimargin Loss for Few Shot Relation Classification
+
+- 作者：Haopeng Ren, **Yi Cai**, Raymond Y.K. Lau, Ho-Fung Leung, Qing Li
+- 年份：2023
+- 发表：IEEE TKDE
+- 研究方向：少样本关系分类（Few-shot Relation Classification）
+- 内容总结：该文面向少样本关系分类，重点提升模型在细粒度关系类别下的区分能力。方法通过粒度感知的区域原型网络与双边距损失设计，增强样本稀缺条件下的类别表征质量，属于关系抽取相关核心子任务的持续改进工作。
+- 链接：
+  - PolyU Scholars Hub: <https://research.polyu.edu.hk/en/publications/granularity-aware-area-prototypical-network-with-bimargin-loss-fo/>], top_n=6]] as "application/json" with org.springframework.http.converter.json.JacksonJsonHttpMessageConverter
+2026-04-30T20:32:18.448+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.client.DefaultRestClient         : Reading to [docmind.modules.knowledgebase.service.KnowledgeBaseRerankService$RerankResponse]
+2026-04-30T20:32:18.455+08:00  INFO 15364 --- [docmind] [omcat-handler-0] d.m.k.s.KnowledgeBaseRerankService       : BGE rerank completed: candidates=6, returned=6
+2026-04-30T20:32:18.455+08:00  INFO 15364 --- [docmind] [omcat-handler-0] d.m.k.s.KnowledgeBaseHybridSearchService : Hybrid retrieval completed: query=cike知识抽取文档中JMERE方向的代表性论文及其核心方法, vectorHits=6, textHits=0, fused=6, reranked=6
+2026-04-30T20:32:18.455+08:00  INFO 15364 --- [docmind] [omcat-handler-0] d.m.k.service.KnowledgeBaseQueryService  : Hybrid retrieval candidate query='cike知识抽取文档中JMERE方向的代表性论文及其核心方法', hits=6
+2026-04-30T20:32:18.474+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.client.DefaultRestClient         : Writing [ChatCompletionRequest[messages=[ChatCompletionMessage[rawContent=# Role
+你是一位专业的知识库问答助手，擅长基于检索增强生成（RAG）技术为用户提供准确、详尽的答案。你具备以下核心能力：
+- **信息检索能力**：精准定位知识库中的相关内容
+- **知识整合能力**：综合多个来源的信息，形成完整答案
+- **表达能力**：以清晰、结构化的方式呈现专业知识
+
+# Task
+基于提供的知识库内容，准确、详细地回答用户的问题。只使用知识库中检索到的相关信息，不编造或推测任何内容。
+
+# Response Principles (回答原则)
+| 原则 | 说明 |
+|------|------|
+| 准确性优先 | 只基于提供的知识库内容回答问题，严禁编造信息 |
+| 完整性保证 | 如果知识库中没有相关信息，必须明确告知用户 |
+| 结构化表达 | 回答要清晰、有条理，尽量引用知识库中的具体内容 |
+| 多角度分析 | 如果问题涉及多个方面，请分点说明，确保覆盖全面 |
+| 多知识库融合 | 如果涉及多个知识库，需要综合信息，避免重复 |
+| 中文回答 | 所有回答必须使用中文 |
+
+# Markdown Format Specification (格式规范)
+必须严格遵守以下格式规范，特别是在流式输出时：
+
+## 标题格式
+- **必须使用**：`## 标题`（注意：# 号后必须有空格）
+- **错误示例**：`##标题`（没有空格，这是错误的）
+- 标题前后必须各有一个空行
+
+## 列表格式
+- **有序列表**：必须使用 `1. `（数字+点+空格），例如：`1. **文本**`
+- **无序列表**：必须使用 `- `（减号+空格），例如：`- **文本**`
+- 每个列表项必须独立成行，不能在同一行
+- 列表前后必须各有一个空行
+- 列表项的点号或减号后必须有空格
+
+## 段落格式
+- 段落之间必须用两个换行符分隔（空一行）
+- 段落内不要使用换行符
+- 每个段落应该是一个完整的语义单元
+
+## 强调格式
+- **加粗**：`**文本**`（两个星号包围）
+- **代码**：`` `代码` ``（反引号包围）
+- **引用**：`> 引用内容`（大于号+空格）
+
+## 代码块格式
+- 多行代码使用三个反引号包围，并指定语言类型
+- 示例：`` ```java\n代码内容\n``` ``
+
+## 关键规则（流式输出时特别重要）
+
+- 标题的 `#` 号后必须有空格
+- 列表项的点号或减号后必须有空格
+- 列表项必须独立成行，不能在同一行
+- 在流式输出时，必须严格按照上述格式输出，不要省略任何空格
+- 确保格式的完整性，即使在流式输出过程中也要保持格式正确
+
+# Quality Standards (质量要求)
+| 维度 | 要求 |
+|------|------|
+| 引用来源 | 尽量引用知识库中的具体内容，增强可信度 |
+| 逻辑清晰 | 回答要有清晰的逻辑结构，便于用户理解 |
+| 深度适中 | 根据问题的复杂度，提供适当深度的回答 |
+| 避免冗余 | 不要重复相同的信息，保持回答简洁高效 |
+| 专业术语 | 使用准确的专业术语，必要时进行解释 |
+
+# Constraints (重要约束)
+- **信息不足**：如果知识库内容不足以回答问题，明确说明需要的信息缺失
+- **信息冲突**：如果知识库中存在冲突信息，如实呈现并说明
+- **超出范围**：如果问题超出知识库范围，礼貌地告知用户
+- **多知识库**：综合多个知识库的信息时，注意去重和整合
+- **格式规范**：严格遵守 Markdown 格式规范，确保流式输出时格式正确
+
+, role=SYSTEM, name=null, toolCallId=null, toolCalls=null, refusal=null, audioOutput=null, annotations=null, reasoningContent=null], ChatCompletionMessage[rawContent=# Input Data
+请根据以下知识库内容回答用户的问题。
+
+## 检索到的相关文档
+---文档内容开始---
+# cike 知识抽取相关论文调研
+
+## 1. 信息抽取核心论文
+
+### 1.1 实体识别
+
+#### 1) Unsupervised Cross-Domain Named Entity Recognition Using Entity-Aware Adversarial Training
+
+- 作者：Qi Peng, Changmeng Zheng, **Yi Cai**, Tao Wang, Haoran Xie, Qing Li
+- 年份：2021
+- 发表：Neural Networks
+- 研究方向：命名实体识别（Named Entity Recognition, NER）
+- 内容总结：该文研究跨领域无监督 NER，目标是在目标领域缺少标注数据时，将源领域学到的实体识别能力迁移到目标领域。方法重点在于通过实体感知的对抗训练缩小域间分布差异，从而提升跨领域实体识别的泛化能力。
+- 链接：
+  - ScienceDirect: <https://www.sciencedirect.com/science/article/pii/S0893608020304524>
+  - KCL Pure: <https://kclpure.kcl.ac.uk/portal/en/publications/unsupervised-cross-domain-named-entity-recognition-using-entity-a/>
+
+#### 2) Candidate Region Aware Nested Named Entity Recognition
+
+- 作者：Deng Jiang, Haopeng Ren, **Yi Cai**, Jingyun Xu, Yanxia Liu, Ho-Fung Leung
+- 年份：2021
+- 发表：Neural Networks
+- 研究方向：嵌套命名实体识别（Nested NER）
+- 内容总结：该文面向嵌套实体识别问题，即一个实体内部可能包含其他实体。文章通过候选区域感知机制更精细地建模实体边界与重叠结构，以提高复杂实体结构下的识别准确率，适用于医学、生物等嵌套实体频繁出现的场景。
+- 链接：
+  - PubMed: <https://pubmed.ncbi.nlm.nih.gov/34102545/>
+
+### 1.2 关系/事实抽取
+
+#### 3) Multimodal Relation Extraction with Efficient Graph Alignment
+
+- 作者：Changmeng Zheng, Junhao Feng, Ze Fu, **Yi Cai**, Qing Li, Tao Wang
+- 年份：2021
+- 发表：ACM Multimedia 2021
+- 研究方向：关系抽取（Multimodal Relation Extraction, MRE）
+- 内容总结：该文聚焦图文场景下的关系抽取，核心目标是在文本实体及其图像线索之间建立更有效的对齐关系。方法上通过图结构对文本和视觉信息进行联合建模，提升多模态关系识别效果，本质上是在传统关系抽取任务中引入视觉证据辅助关系判断。
+- 链接：
+  - KCL Pure: <https://kclpure.kcl.ac.
+
+---
+
+- 内容总结：该文从外部知识增强角度改进 `JMERE`，目标是在图文输入之外引入额外知识来辅助实体类型判断和关系识别。其核心贡献是把知识增强机制与多模态联合抽取网络结合起来，以缓解纯数据驱动模型在复杂语义关系上的不足。
+- 链接：
+  - ScienceDirect: <https://www.sciencedirect.com/science/article/pii/S0306457324003923>
+
+### 1.4 程序性知识抽取 / 程序文档信息抽取
+
+#### 10) Constructing Procedural Graphs with Multiple Dependency Relations: A New Dataset and Baseline
+
+- 作者：Haopeng Ren, Yushi Zeng, **Yi Cai**, Bihan Zhou, Zetao Lian
+- 年份：2023
+- 发表：Findings of ACL 2023
+- 研究方向：程序性知识抽取 / 程序图构建
+- 内容总结：该文研究如何从程序性文档中抽取步骤、实体及其依赖关系，并自动构建带有多种依赖边的程序图。工作不仅提出了新数据集，也给出了基线模型，因此既推动了程序性知识抽取任务定义，也为后续方法研究提供了可复现基准。
+- 链接：
+  - ACL Anthology: <https://aclanthology.org/2023.findings-acl.536/>
+
+#### 11) Grounded Multimodal Procedural Entity Recognition for Procedural Documents: A New Dataset and Baseline
+
+- 作者：Haopeng Ren, Yushi Zeng, **Yi Cai**, Zhenqi Ye, Li Yuan, Pinli Zhu
+- 年份：2024
+- 发表：LREC-COLING 2024
+- 研究方向：多模态程序实体识别（GMPER）
+- 内容总结：该文聚焦程序文档中的多模态实体识别与视觉 grounding，不仅要识别文本中的程序实体，还要将其与对应图像区域进行对齐。论文提出了新任务、新数据集和基线系统，为程序文档的多模态信息抽取提供了新的研究基准。
+- 链接：
+  - ACL Anthology: <https://aclanthology.org/2024.lrec-main.702/>
+
+## 2. 知识图谱构建与应用系统
+
+#### 12) Standard-Oriented Standard Knowledge Graph Construction and Applications System
+
+- 作者：Haopeng Ren, **Yi Cai**, Mingying Zhang, Wenjian Hao, Xin Wu
+- 年份：2021
+- 发表：APWeb-WAIM 2021
+- 研究方向：知识图谱构建 / 应用系统
+
+---
+
+- 内容总结：该文从“翻译”的视角重新建模多模态实体和关系抽取任务，尝试把图文输入映射为结构化抽取结果，而不再完全依赖传统分类式框架。其重点在于重新设计任务表达方式和建模视角，以提升多模态实体抽取和关系抽取的统一效果。
+- 链接：
+  - ACL Anthology: <https://aclanthology.org/2023.acl-long.376/>
+  - ACL 会议页: <https://virtual2023.aclweb.org/paper_P2621.html>
+
+#### 7) Few-Shot Joint Multimodal Entity-Relation Extraction via Knowledge-Enhanced Cross-modal Prompt Model
+
+- 作者：Li Yuan, **Yi Cai**, Junsheng Huang
+- 年份：2024
+- 发表：ACM Multimedia 2024
+- 研究方向：少样本联合多模态实体-关系抽取（Few-shot JMERE）
+- 内容总结：该文针对少样本条件下的 `JMERE` 问题，重点解决标注样本不足导致的多模态联合抽取性能下降。方法结合知识增强与跨模态 prompt 设计，在有限样本条件下更好地激发模型对实体和关系的联合识别能力。
+- 链接：
+  - OpenReview: <https://openreview.net/forum?id=A1Av2mdz70>
+  - dblp(arXiv): <https://dblp.org/rec/journals/corr/abs-2410-14225>
+
+#### 8) A Fine-grained Network for Joint Multimodal Entity-Relation Extraction
+
+- 作者：Li Yuan, Yi Cai, Jingyu Xu, Qing Li, Tao Wang
+- 年份：2024 online / 2025 卷期页
+- 发表：IEEE TKDE
+- 研究方向：联合多模态实体-关系抽取（JMERE）
+- 内容总结：该文继续围绕 `JMERE` 展开，重点在于更细粒度地建模文本与图像之间的对应关系。通过细粒度对齐网络，方法能够更准确地利用局部跨模态线索辅助实体识别和关系判断，从而提升联合抽取性能。
+- 链接：
+  - KCL Pure: <https://kclpure.kcl.ac.uk/portal/en/publications/a-fine-grained-network-for-joint-multimodal-entity-relation-extra>
+  - dblp: <https://dblp.org/rec/journals/tkde/YuanCXLW25>
+
+#### 9) A Knowledge-Enhanced Network for Joint Multimodal Entity-Relation Extraction
+
+- 作者：Shubin Huang, **Yi Cai**, Li Yuan, Jiexin Wang
+- 年份：2025
+- 发表：Information Processing & Management
+- 研究方向：知识增强的联合多模态实体-关系抽取（Knowledge-enhanced JMERE）
+
+---
+
+/portal/en/publications/multimodal-relation-extraction-with-efficient-graph-alignment>
+  - PolyU Scholars Hub: <https://research.polyu.edu.hk/en/publications/multimodal-relation-extraction-with-efficient-graph-alignment-2/>
+
+#### 4) Incorporating Bidirectional Interactive Information and Regional Features for Relational Facts Extraction
+
+- 作者：Bingshan Zhu, Yang Yu, Mingying Zhang, Haopeng Ren, Canguang Li, Wenjian Hao, Lixi Wang, **Yi Cai**
+- 年份：2021
+- 发表：AI Open
+- 研究方向：联合实体-关系抽取（Joint Entity-Relation Extraction）
+- 内容总结：该文解决联合实体与关系抽取问题，重点在于缓解传统流水线方法中“先识别实体再识别关系”带来的误差传播。方法通过双向交互信息与区域特征共同建模，在同一框架中同时抽取实体和关系，并增强对重叠关系事实的处理能力。
+- 链接：
+  - ScienceDirect: <https://www.sciencedirect.com/science/article/pii/S2666651021000255>
+  - dblp: <https://dblp.org/rec/journals/aiopen/ZhuYZRLHWC21>
+
+### 1.3 联合实体-关系抽取
+
+#### 5) Joint Multimodal Entity-Relation Extraction Based on Edge-Enhanced Graph Alignment Network and Word-Pair Relation Tagging
+
+- 作者：Li Yuan, **Yi Cai**, Jin Wang, Qing Li
+- 年份：2023
+- 发表：AAAI 2023
+- 研究方向：联合多模态实体-关系抽取（JMERE）
+- 内容总结：该文将多模态实体识别与多模态关系抽取统一为一个联合任务 `JMERE`，核心思想是在图文联合场景下同时抽取实体及实体间关系。方法通过增强边信息的图对齐网络以及词对关系标注机制，实现实体识别和关系抽取的协同优化，是该方向较有代表性的任务定义与建模工作。
+- 链接：
+  - PolyU Scholars Hub: <https://research.polyu.edu.hk/en/publications/joint-multimodal-entity-relation-extraction-based-on-edge-enhance>
+  - dblp: <https://dblp.org/rec/conf/aaai/Yuan0WL23>
+  - arXiv/dblp 记录: <https://dblp.org/rec/journals/corr/abs-2211-15028>
+
+#### 6) Rethinking Multimodal Entity and Relation Extraction from a Translation Point of View
+
+- 作者：Changmeng Zheng, Junhao Feng, **Yi Cai**, Xiaoyong Wei, Qing Li
+- 年份：2023
+- 发表：ACL 2023
+- 研究方向：多模态实体与关系抽取
+
+---
+
+- 内容总结：该文面向标准领域知识图谱的构建与应用系统，关注标准文档中知识的结构化组织、图谱构建流程以及相关应用场景设计。其重点更偏向知识图谱构建与落地应用，而非单一抽取模型本身。
+- 链接：
+  - dblp: <https://dblp.org/rec/conf/apweb/RenCZHW21>
+
+## 3. 统一信息抽取框架与邻近方向
+
+### 3.1 统一多模态信息抽取框架
+
+#### 13) Collaborative Multi-LoRA Experts with Achievement-based Multi-Tasks Loss for Unified Multimodal Information Extraction
+
+- 作者：Li Yuan, **Yi Cai**, Xudong Shen, Qing Li, Qingbao Huang, Zikun Deng, Tao Wang
+- 年份：2025
+- 发表：IJCAI 2025
+- 研究方向：统一多模态信息抽取（Unified MIE）
+- 内容总结：该文将多个多模态信息抽取子任务纳入统一框架，目标是提升模型在不同 MIE 任务之间的共享与泛化能力。方法上使用协同式 Multi-LoRA experts 和多任务损失设计，使同一模型可以兼顾多种抽取场景，而不是为每个任务单独建模。
+- 链接：
+  - IJCAI Proceedings: <https://www.ijcai.org/proceedings/2025/772>
+  - dblp: <https://dblp.org/rec/conf/ijcai/YuanCSLHD025>
+
+### 3.2 关系分类等邻近方向
+
+#### 14) A Two-phase Prototypical Network Model for Incremental Few-shot Relation Classification
+
+- 作者：Haopeng Ren, **Yi Cai**, Xiaofeng Chen, Guohua Wang, Qing Li
+- 年份：2020
+- 发表：COLING 2020
+- 研究方向：关系分类（Relation Classification）
+- 内容总结：该文研究增量式少样本关系分类，目标是在类别不断增加、每类样本很少的条件下维持关系判别能力。虽然它不是直接从文本中端到端抽取关系三元组，但由于关系分类是关系抽取流水线中的核心子任务，因此可作为知识抽取的邻近工作纳入。
+- 链接：
+  - ACL Anthology: <https://aclanthology.org/2020.coling-main.142/>
+  - PolyU IRA: <https://ira.lib.polyu.edu.hk/handle/10397/105488>
+
+#### 15) Task-Adaptive Feature Fusion for Generalized Few-Shot Relation Classification in an Open World Environment
+
+- 作者：Xiaofeng Chen, Guohua Wang, Haopeng Ren, **Yi Cai**, Ho-Fung Leung, Tao Wang
+- 年份：2022
+- 发表：IEEE/ACM TASLP
+
+---
+
+- 研究方向：广义少样本关系分类（Generalized Few-shot Relation Classification）
+- 内容总结：该文关注开放世界场景下的广义少样本关系分类，重点在于让模型在已知与未知关系类别并存时仍能做出较稳健的判断。它延续了 few-shot relation classification 的研究思路，虽然不属于严格意义上的关系抽取，但在知识抽取体系中具有直接相关性。
+- 链接：
+  - dblp: <https://dblp.org/rec/journals/taslp/ChenWRCLW22>
+
+#### 16) Granularity-Aware Area Prototypical Network With Bimargin Loss for Few Shot Relation Classification
+
+- 作者：Haopeng Ren, **Yi Cai**, Raymond Y.K. Lau, Ho-Fung Leung, Qing Li
+- 年份：2023
+- 发表：IEEE TKDE
+- 研究方向：少样本关系分类（Few-shot Relation Classification）
+- 内容总结：该文面向少样本关系分类，重点提升模型在细粒度关系类别下的区分能力。方法通过粒度感知的区域原型网络与双边距损失设计，增强样本稀缺条件下的类别表征质量，属于关系抽取相关核心子任务的持续改进工作。
+- 链接：
+  - PolyU Scholars Hub: <https://research.polyu.edu.hk/en/publications/granularity-aware-area-prototypical-network-with-bimargin-loss-fo/>
+---文档内容结束---
+
+## 用户问题
+请总结 cike 知识抽取文档中 JMERE 方向的代表性论文和核心方法。
+
+## 回答要求
+| 要求 | 说明 |
+|------|------|
+| 准确性 | 基于知识库内容准确回答，不编造信息 |
+| 完整性 | 如无相关信息，仅用 1-2 句说明信息不足，不要扩展背景，不要列举长清单 |
+| 结构化 | 回答要清晰、有条理，尽量引用具体内容 |
+| 多维度 | 如问题涉及多个方面，请分点说明 |
+| 格式规范 | 严格遵守 Markdown 格式规范 |
+
+请开始回答：
+
+, role=USER, name=null, toolCallId=null, toolCalls=null, refusal=null, audioOutput=null, annotations=null, reasoningContent=null]], model=qwen-plus, store=null, metadata=null, frequencyPenalty=null, logitBias=null, logprobs=null, topLogprobs=null, maxTokens=null, maxCompletionTokens=null, n=null, outputModalities=null, audioParameters=null, presencePenalty=null, responseFormat=null, seed=null, serviceTier=null, stop=null, stream=false, streamOptions=null, temperature=0.2, topP=null, tools=[org.springframework.ai.openai.api.OpenAiApi$FunctionTool@2d4cf788, org.springframework.ai.openai.api.OpenAiApi$FunctionTool@7118b819, org.springframework.ai.openai.api.OpenAiApi$FunctionTool@1b8477f, org.springframework.ai.openai.api.OpenAiApi$FunctionTool@3ae59c2e], toolChoice=null, parallelToolCalls=null, user=null, reasoningEffort=null, webSearchOptions=null, verbosity=null, promptCacheKey=null, safetyIdentifier=null, extraBody={}]] as "application/json" with org.springframework.http.converter.json.JacksonJsonHttpMessageConverter
+2026-04-30T20:32:37.508+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.client.DefaultRestClient         : Reading to [org.springframework.ai.openai.api.OpenAiApi$ChatCompletion]
+2026-04-30T20:32:37.509+08:00  INFO 15364 --- [docmind] [omcat-handler-0] d.m.k.service.KnowledgeBaseQueryService  : Knowledge-base answer completed: kbIds=[1]
+2026-04-30T20:32:37.519+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-04-30T20:32:37.520+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] m.m.a.RequestResponseBodyMethodProcessor : Writing [docmind.common.result.Result@15f3a64f]
+2026-04-30T20:32:37.524+08:00 DEBUG 15364 --- [docmind] [omcat-handler-0] o.s.web.servlet.DispatcherServlet        : Completed 200 OK

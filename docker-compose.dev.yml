@@ -1,16 +1,16 @@
-# 本地开发依赖服务
-# 用法：docker compose -f docker-compose.dev.yml up -d
-# 停止：docker compose -f docker-compose.dev.yml down
-# 清除数据：docker compose -f docker-compose.dev.yml down -v
+# ????????
+# ???docker compose -f docker-compose.dev.yml up -d
+# ???docker compose -f docker-compose.dev.yml down
+# ?????docker compose -f docker-compose.dev.yml down -v
 
 services:
   postgres:
     image: pgvector/pgvector:pg16
-    container_name: interview-postgres
+    container_name: docmind-postgres
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-postgres}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-123456}
-      POSTGRES_DB: ${POSTGRES_DB:-interview_guide}
+      POSTGRES_DB: ${POSTGRES_DB:-docmind}
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
@@ -24,7 +24,7 @@ services:
 
   redis:
     image: redis:7
-    container_name: interview-redis
+    container_name: docmind-redis
     ports:
       - "6379:6379"
     volumes:
@@ -37,11 +37,11 @@ services:
 
   rustfs:
     image: rustfs/rustfs:latest
-    container_name: interview-rustfs
+    container_name: docmind-rustfs
     command: ["/data"]
     environment:
-      RUSTFS_ACCESS_KEY: ${RUSTFS_ACCESS_KEY:-rustfsadmin}
-      RUSTFS_SECRET_KEY: ${RUSTFS_SECRET_KEY:-rustfsadmin}
+      RUSTFS_ACCESS_KEY: ${RUSTFS_ACCESS_KEY:-minioadmin}
+      RUSTFS_SECRET_KEY: ${RUSTFS_SECRET_KEY:-minioadmin}
       RUSTFS_CONSOLE_ENABLE: "true"
     ports:
       - "9000:9000"
@@ -54,8 +54,8 @@ services:
       timeout: 3s
       retries: 5
 
-# 首次启动后，浏览器访问 http://localhost:9001
-# 使用 ${RUSTFS_ACCESS_KEY} / ${RUSTFS_SECRET_KEY} 登录，手动创建名为 interview-guide 的 bucket
+# ??????????? http://localhost:9001
+# ?? ${RUSTFS_ACCESS_KEY} / ${RUSTFS_SECRET_KEY} ????????? docmind ? bucket
 
 volumes:
   postgres_data:

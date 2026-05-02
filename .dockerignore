@@ -8,10 +8,8 @@
 .gitignore
 .gitattributes
 
-# Gradle
-.gradle
-**/build/
-!gradle/wrapper/gradle-wrapper.jar
+# Maven
+**/target
 
 # Node.js (Frontend)
 **/node_modules

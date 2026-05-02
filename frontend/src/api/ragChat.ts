@@ -1,6 +1,6 @@
 import { request, getErrorMessage } from './request';
 
-const API_BASE_URL = import.meta.env.PROD ? '' : 'http://localhost:8080';
+const API_BASE_URL = import.meta.env.PROD ? '' : 'http://localhost:8081';
 
 // ========== 类型定义 ==========
 
